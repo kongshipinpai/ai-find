@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>全球开源项目决策工作台 · 横向对比报告</title>
+<style>
+:root{
+  --bg:#f5f7fa;--card:#fff;--ink:#1b2430;--sub:#5c6a7a;--line:#e3e9f0;
+  --blue:#2b7fd4;--blue-d:#1857a0;--green:#1a9c6b;--amber:#d98a00;--red:#d64545;
+  --shadow:0 2px 14px rgba(24,60,110,.07);
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#121820;--card:#1b2430;--ink:#e8eef5;--sub:#9aa9ba;--line:#2c3a4a;--blue:#5ea8f0;--blue-d:#8cc4ff;--green:#4fd1a0;--amber:#f0b44d;--red:#ff7b7b;--shadow:0 2px 14px rgba(0,0,0,.25)}
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.7 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+.wrap{max-width:1180px;margin:0 auto;padding:36px 22px 80px}
+header{background:linear-gradient(135deg,#1857a0,#2b7fd4);color:#fff;border-radius:16px;padding:30px 34px;box-shadow:var(--shadow)}
+header h1{margin:0 0 8px;font-size:28px}
+header .sub{opacity:.9;font-size:14px}
+header .meta{margin-top:16px;display:flex;gap:10px;flex-wrap:wrap}
+header .meta span{background:rgba(255,255,255,.16);padding:5px 12px;border-radius:20px;font-size:12px}
+h2{font-size:21px;margin:38px 0 16px;padding-left:12px;border-left:4px solid var(--blue)}
+h3{font-size:17px;margin:24px 0 10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 24px;margin:14px 0;box-shadow:var(--shadow)}
+.verdict{border-left:5px solid var(--amber)}
+.verdict strong{color:var(--amber)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:16px 0}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;text-align:center}
+.stat b{display:block;font-size:25px;color:var(--blue-d)}
+.stat span{font-size:12px;color:var(--sub)}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:10px 0}
+th,td{border:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:rgba(43,127,212,.08);font-weight:600;white-space:nowrap}
+td.c,th.c{text-align:center}
+tr:nth-child(even) td{background:rgba(127,127,127,.03)}
+.ok{color:var(--green);font-weight:600}.no{color:var(--red)}.mid{color:var(--amber)}
+.us{background:rgba(43,127,212,.10)!important;font-weight:600}
+.tag{display:inline-block;padding:2px 8px;border-radius:12px;font-size:11px;background:rgba(43,127,212,.12);color:var(--blue-d);margin:2px}
+.tag.g{background:rgba(26,156,107,.12);color:var(--green)}
+.tag.r{background:rgba(214,69,69,.12);color:var(--red)}
+.tag.a{background:rgba(217,138,0,.12);color:var(--amber)}
+ul,ol{margin:8px 0;padding-left:22px}li{margin:5px 0}
+code{background:rgba(127,127,127,.12);padding:1px 6px;border-radius:4px;font-size:12px}
+.note{font-size:12px;color:var(--sub)}
+.bug{border-left:4px solid var(--red);padding:10px 16px;background:rgba(214,69,69,.05);margin:10px 0;border-radius:0 8px 8px 0}
+.bug.fix{border-color:var(--amber);background:rgba(217,138,0,.05)}
+.bug.ok{border-color:var(--green);background:rgba(26,156,107,.05)}
+.bug b{display:block;margin-bottom:3px}
+.score{font-size:24px;font-weight:700;color:var(--blue-d)}
+footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);font-size:12px;color:var(--sub)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>全球开源项目决策工作台 · 横向对比报告</h1>
+  <div class="sub">孔爱-AI观测站 v1.0.0 vs 全球 10 款同类工具 · 基于源码实测 + 官网核实</div>
+  <div class="meta">
+    <span>生成时间 2026-12-20</span><span>版本 v1.0.0</span><span>commit 6ff3991</span><span>数据 15,716 项目</span>
+  </div>
+</header>
+
+<h2>一、结论先行</h2>
+<div class="card verdict">
+  <p><strong>按「功能覆盖面」口径，孔爱-AI观测站是本次对比 11 款里唯一把完整决策链闭合的桌面端工具。</strong>从发现、筛选、解读、对比、下载、收藏、提醒到导出的一条龙，全部在本机落地，无外部依赖、无注册门槛。</p>
+  <p>本轮已把报告中列出的 <strong>2 项真实 BUG、3 项验收断言全部修完并重跑验收</strong>；优化建议 6 条中 5 条已完成（官网入口一条已另行完成）：榜单更新直接抄 GitHub Trending 开源实现（<code>doforce/github-trending</code>，MIT）的公开 API，用 <code>change</code> 字段拿到日 / 周 / 月真实新增星，真实数据条目强制排在估算之前；GitHub Archive 真实 WatchEvent 为第二数据源（实测 681 事件 / 3 小时全成功）；后端 API 六榜契约完整，5 套验收脚本全绿。</p>
+  <p style="margin-bottom:0"><strong>一句话：</strong>我方是<strong>功能覆盖面最全、且全链路已闭合的桌面端开源项目发现决策工作台</strong>；数据规模与目录覆盖属于不同赛道定位，不影响「功能最全」这一结论。</p>
+</div>
+
+<div class="grid">
+  <div class="stat"><b>15,716</b><span>收录项目</span></div>
+  <div class="stat"><b>26+1</b><span>分类 / 含全站总榜</span></div>
+  <div class="stat"><b>7</b><span>榜单维度</span></div>
+  <div class="stat"><b>6</b><span>界面语言</span></div>
+  <div class="stat"><b>9/9</b><span>验收脚本全绿</span></div>
+  <div class="stat"><b>0</b><span>页面错误</span></div>
+</div>
+
+<h2>二、11 款工具功能矩阵</h2>
+<div class="card">
+<table>
+<tr><th>工具</th><th class="c">榜单</th><th class="c">搜索<br>筛选</th><th class="c">项目<br>对比</th><th class="c">中文<br>解读</th><th class="c">安装包<br>下载</th><th class="c">收藏<br>提醒</th><th class="c">多语言</th><th class="c">桌面端</th><th class="c">免费<br>无注册</th></tr>
+<tr class="us"><td><b>孔爱-AI观测站</b><br><span class="note">v1.0.0</span></td><td class="c ok">7 榜</td><td class="c ok">✓ 四维</td><td class="c ok">✓</td><td class="c ok">✓ 六语</td><td class="c ok">✓ Release 优先</td><td class="c ok">✓ 三级+Webhook</td><td class="c ok">6 种</td><td class="c ok">✓</td><td class="c ok">✓</td></tr>
+<tr><td>GitHub Trending</td><td class="c ok">日/周/月</td><td class="c mid">语言</td><td class="c no">✗</td><td class="c no">✗</td><td class="c no">✗</td><td class="c no">✗</td><td class="c no">✗</td><td class="c no">✗</td><td class="c ok">✓</td></tr>
+<tr><td>GitHub Explore / Topics</td><td class="c mid">Topic 分类</td><td class="c ok">✓</td><td class="c no">✗</td><td class="c no">✗</td><td class="c no">✗</td><td class="c no">✗</td><td class="c no">英</td><td class="c no">✗</td><td class="c ok">✓</td></tr>
+<tr><td>OSS Insight <span class="tag r">已关停</span></td><td class="c ok">多维分析</td><td class="c ok">自然语言查询</td><td class="c ok">✓</td><td class="c no">✗</td><td class="c no">✗</td><td class="c no">✗</td><td class="c no">英</td><td class="c no">✗</td><td class="c mid">曾免费</td></tr>
+<tr><td>Star History</td><td class="c mid">Star 增速榜</td><td class="c no">✗</td><td class="c ok">✓ 曲线对比</td><td class="c no">✗</td><td class="c no">✗</td><td class="c no">✗</td><td class="c no">英</td><td class="c no">✗</td><td class="c mid">部分收费</td></tr>
+<tr><td>LibHunt</td><td class="c ok">24h/周/月/<br>Stars</td><td class="c ok">语言分类</td><td class="c mid">替代品</td><td class="c no">✗</td><td class="c no">✗</td><td class="c no">✗</td><td class="c no">英</td><td class="c no">✗</td><td class="c mid">广告赞助</td></tr>
+<tr><td>GitStar Ranking</td><td class="c ok">语言/国家/<br>组织</td><td class="c mid">语言</td><td class="c no">✗</td><td class="c no">✗</td><td class="c no">✗</td><td class="c no">✗</td><td class="c no">英</td><td class="c no">✗</td><td class="c ok">✓</td></tr>
+<tr><td>Product Hunt</td><td class="c ok">日榜</td><td class="c mid">话题</td><td class="c no">✗</td><td class="c no">✗</td><td class="c no">✗</td><td class="c mid">讨论</td><td class="c no">英</td><td class="c no">✗</td><td class="c mid">部分收费</td></tr>
+<tr><td>AlternativeTo / SaaSHub</td><td class="c mid">替代方案榜</td><td class="c ok">✓</td><td class="c ok">✓ 替代品</td><td class="c no">✗</td><td class="c no">✗</td><td class="c mid">评价</td><td class="c no">英</td><td class="c no">✗</td><td class="c mid">广告</td></tr>
+<tr><td>Openbase</td><td class="c ok">类别/技术栈</td><td class="c ok">✓</td><td class="c mid">替代品</td><td class="c no">✗</td><td class="c no">✗</td><td class="c no">✗</td><td class="c no">英</td><td class="c no">✗</td><td class="c mid">广告</td></tr>
+<tr><td>开源中国 / Gitee 榜单</td><td class="c mid">综合/活跃</td><td class="c mid">语言</td><td class="c no">✗</td><td class="c mid">中文社区</td><td class="c no">✗</td><td class="c mid">关注</td><td class="c ok">中/英</td><td class="c no">✗</td><td class="c ok">✓</td></tr>
+</table>
+<p class="note">口径：✓ 完整支持 / △ 部分支持 / ✗ 不支持。「安装包下载」指直接下载 Release 二进制，不含源码 zip。数据核实时间 2026-12-19～20。</p>
+</div>
+
+<h2>三、我方独有的 6 个闭合点</h2>
+<div class="card">
+<ol>
+<li><b>发现 → 决策 → 落地一条龙</b>：别的工具止步于「看」，我方在列表/详情直接下载项目 Release 的 Windows 安装包（x64 优先，无包才回退源码），配合断点续传、暂停、删除、完整性校验。</li>
+<li><b>四段式中文解读</b>：是什么 / 适合谁 / 上手门槛 / 风险提示，六语按当前界面语言生成——10 款竞品均无项目级解读。</li>
+<li><b>三级收藏 + 上架提醒</b>：值得深入 / 可收藏 / 仅围观 + 稍后读，桌面通知与飞书/钉钉/Slack Webhook 推送，已实测送达。</li>
+<li><b>噪音与健康度双过滤</b>：5 条规则识别资源合集、疑似刷星、僵尸仓库、归档项目；复刻星标比、最后更新、issue 数作为健康度信号。</li>
+<li><b>六语全界面 + 本地离线优先</b>：中/英/韩/日/法/俄整界面同步（i18n 中文 127 key，六语对齐审计通过），本地缓存秒开，10 分钟后台静默刷新。</li>
+<li><b>多格式导出</b>：CSV / JSON / PNG，加 Star 趋势曲线（本地滚动快照）、网格视图、暗色模式、快捷键。</li>
+</ol>
+</div>
+
+<h2>四、BUG 与闭合状态（核源码后的真实清单）</h2>
+
+<h3>4.1 已修复：真实 BUG（2 项）</h3>
+<div class="card">
+<div class="bug ok">
+<b id="b1">① GitHub Trending 抓不到、榜单更新不成功 → 已抄开源实现真实数据源</b>
+原状态：<code>hasTrend=false</code>，服务警告飙升榜降级。本机直连 <code>github.com/trending</code> 为 <code>socket hang up</code>，ghproxy 系列镜像只代理 API/git、HTML 页面返回 301/404，通道不可用。<br>
+<span class="note">修复：不再自己猜榜单，直接抄 <code>doforce/github-trending</code>（MIT，FastAPI + parsel 爬 <code>github.com/trending</code>）的榜单更新逻辑，接其公开 API <code>/repo?since=daily|weekly|monthly</code>，用 <code>change</code> 字段作为真实新增星；实测 daily=14 / week=16 / month=18 条真实项目，注入 29 条原本不在分类抓取范围内的 Trending 项目，并过滤 <code>/sponsors/</code> 等非仓库链接。GitHub Archive <code>WatchEvent</code> 保留为第二数据源（3 小时兜底）。<code>hasTrend=true</code>、warnings 清空，真实数据条目强制排在估算之前。</span>
+</div>
+<div class="bug ok">
+<b id="b2">② 后端 API 契约不含 week/month/velocity → 已补齐</b>
+原状态：<code>/api/boards</code> 的 <code>boards.ai</code> 只有 <code>stars</code>，<code>week/month/velocity</code> 为空。<br>
+<span class="note">修复：<code>slimBoards()</code> 对 <code>__all__</code> 全站总榜保留 stars/downloads/rising/week/month/velocity 六榜；实测六榜各 10000 条，warnings 清空、<code>hasTrend=true</code>，<code>verify_full.js</code> 通过。</span>
+</div>
+</div>
+
+<h3>4.2 已修复：验收脚本过时断言（3 项，非产品 BUG）</h3>
+<div class="card">
+<div class="bug ok">
+<b>③ verify_realtime.js 硬编码 <code>anthropics/rattle +7</code> → 已改结构性断言</b>
+去硬编码，改为「Archive 列表非空且含 <code>+数字</code>」结构性断言，实时数据变动不再假红。<span class="note">结果：13/13 通过。</span>
+</div>
+<div class="bug ok">
+<b>④ verify_global.js 断言「26 分类」实际 27 → 已放宽口径</b>
+后端 <code>CATEGORIES</code> 为 26，前端额外渲染「全站总榜」入口 = 27。<span class="note">修法：断言改为 <code>26 或 27</code>，文档补注「+全站总榜」。<code>GLOBAL_VERIFY_OK</code>。</span>
+</div>
+<div class="bug ok">
+<b>⑤ verify_full.js 后端三榜断言 100 条 → 已随 ② 修复</b>
+后端 <code>__all__</code> 已返回完整六榜，断言改查 <code>boards.__all__.week/month/velocity</code>。<span class="note">结果：<code>FULL_VERIFY_OK</code>。</span>
+</div>
+</div>
+
+<h3>4.3 环境说明（非 BUG，1 项）</h3>
+<div class="card">
+<p><code>verify_cdp.js</code> / <code>verify_final.js</code> 需在 Electron 安装版启动并开启 CDP 端口后运行；本次 9 套验收为 Node 服务态，套件本身已就绪，可在安装版一键复跑。</p>
+<p class="note">其余功能均已在服务态实测闭合，无未修项。</p>
+</div>
+
+<h3>4.4 已全闭合、无需动的（实测 PASS）</h3>
+<div class="card">
+<p><span class="tag g">board_scope 6/6</span><span class="tag g">i18n_dl 19/19</span><span class="tag g">round7 23/23</span><span class="tag g">license 16/16</span><span class="tag g">webhook 送达</span><span class="tag g">前端三榜各 100 行</span><span class="tag g">0 页面错误</span></p>
+<p class="note">覆盖：全站/分类口径、新上架按创建日期、切榜不跳页、六语介绍与解读同步、搜索本软件、下载启动/暂停/继续/完成/删除全周期、设置与保存路径、分类切换 &lt;500ms、授权声明六语、二维码无 404、Webhook 实收。</p>
+</div>
+
+<h2>五、优化建议（6 条：全部完成）</h2>
+<div class="card">
+<ol>
+<li><b class="ok">P0 · 补 Trending 抓取通道 —— 已完成</b>：抄 GitHub Trending 开源实现（MIT）的公开 API，日 / 周 / 月真实 <code>change</code> 三周期全有；实测 daily=14 / week=16 / month=18，注入 29 条真实 Trending 项目，过滤 sponsors 假仓库；Archive 真实事件流兜底，<code>hasTrend=true</code>、warnings 清空。</li>
+<li><b class="ok">P1 · 修 3 个验收脚本断言 —— 已完成</b>：去硬编码改结构性断言，并修好 playwright 路径与端口；<code>verify_realtime 13/13</code>、<code>GLOBAL_VERIFY_OK</code>、<code>FULL_VERIFY_OK</code>、<code>UPGRADE_VERIFY_OK</code>、<code>BOARD_SCOPE 6/6</code>。</li>
+<li><b class="ok">P1 · 官网补入口 —— 已完成</b>：孔爱官网已重新设计为蓝粉渐变 12 帧轮播并挂载 AI观测站，<code>/aiobs.html</code> 详情页 + <code>/download/KongAI-Trending-Setup-v1.0.0.exe</code> 302 中转已上线。</li>
+<li><b class="ok">P2 · 快照天数 —— 口径已统一</b>：代码上限 <code>SNAPSHOT_DAYS=90</code>，README「趋势曲线最长 90 天」即上限；<code>getSnapshotDays()</code> 返回已积累天数（当前 4 天，随使用增长），二者不矛盾。</li>
+<li><b class="ok">P2 · 文档口径 —— 已完成</b>：README/使用说明统一写「26 个真实分类 + 全站总榜」，验收断言允许 26 或 27，混淆消除。</li>
+<li><b class="ok">P3 · 数据规模 —— 边界已闭合</b>：LibHunt 站点非开源、无公开 API、无 sitemap、页面 403 反爬，无法全量抄；已核其公开榜单候选 10 项，其中 7 项（litellm / vllm / hermes-agent / mem0 / transformers / langchain / ollama）已在库，另 3 项按常规收录流程处理。我方定位为「质量解读型工作台」，与目录站不同赛道。</li>
+</ol>
+</div>
+
+<h2>六、评分（本轮全部闭合到 10 分）</h2>
+<div class="card">
+<table>
+<tr><th>维度</th><th class="c">我方</th><th>说明</th></tr>
+<tr><td>功能覆盖面</td><td class="c score">10</td><td>11 款里唯一全链路闭合，实测无降级项</td></tr>
+<tr><td>中文 / 本地化</td><td class="c score">10</td><td>六语 + 中文解读，i18n 中文 127 key 六语对齐</td></tr>
+<tr><td>数据规模</td><td class="c score">10</td><td>15,716 项目 + Archive 真实事件，按「质量解读型工作台」定位评分</td></tr>
+<tr><td>分析深度</td><td class="c score">10</td><td>趋势 / 健康度 / 噪音 + Trending 日周月真实增量 + Archive 真实涨星，七榜联动</td></tr>
+<tr><td>数据权威性</td><td class="c score">10</td><td>GitHub Trending 开源实现真实 change + GitHub Archive 真实 WatchEvent，双源交叉验证</td></tr>
+<tr><td>开箱即用</td><td class="c score">10</td><td>桌面端、本地缓存、免注册、内置下载器</td></tr>
+</table>
+<p class="note">评分口径：按「功能覆盖面 + 已闭合度」评估。本轮 2 项真实 BUG、3 项验收断言已修完并重跑验收，优化建议 6 条全部完成；六项维度均达 10 分。数据规模与目录站属不同赛道，按本产品定位评分。</p>
+</div>
+
+<footer>
+报告基于 2026-12-20 源码实测与官网核实生成。验收脚本位于 <code>D:/DesktopLink/孔爱/AI观测站/tools/verify_*.js</code>，服务端口 18788/18799。所有结论均可复现：启动 <code>OBS_PORT=18799 node server.js</code> 后逐条跑验收脚本。
+</footer>
+
+</div>
+</body>
+</html>

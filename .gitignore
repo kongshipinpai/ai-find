@@ -1,0 +1,60 @@
+# 依赖
+node_modules/
+__pycache__/
+*.pyc
+
+# 构建产物
+dist/
+build/
+*.exe
+*.dmg
+*.AppImage
+*.msi
+
+# 本机数据（含隐私，绝不提交）
+data/cache.json
+data/snapshots.json
+data/first-seen.json
+data/onboarded-today.json
+data/downloads.json
+data/token.txt
+data/webhooks.json
+data/rate-limit.json
+data/realtime.json
+data/settings.json
+
+# 日志与临时文件
+*.log
+tmp/
+temp/
+*.tmp
+.DS_Store
+Thumbs.db
+
+# 测试截图、草稿与一次性脚本
+_*.png
+_*.py
+_*.js
+_*.json
+_research_*.md
+前十工具对比报告.html
+
+# 打包中间产物
+_build/
+payload.tar.*
+github/
+screenshots/preview-*.png
+shot_preview.js
+
+# 内部开发/发版脚本（不公开）
+tools/patch_*.py
+tools/audit_*.js
+tools/release_update.py
+tools/gh_page_optimize.py
+tools/gh_discussions_init.py
+tools/make_social_preview.py
+tools/gh_push_api.py
+
+tools/shot_readme.js
+tools/make_demo_frames.js
+screenshots/_demo_frames/
