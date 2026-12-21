@@ -33,7 +33,7 @@ let devMode = false;         // 开发者榜模式
 
 const I18N = {
   zh: {
-    appName: '孔爱 · AI观测站', tagline: '全球开源项目实时排行榜',
+    appName: '孔爱-AI观测站', tagline: '全球开源项目实时排行榜',
     searchPlaceholder: '搜索项目名称、简介、标签…', clearSearch: '清除搜索',
     langLabel: '界面语言', themeDark: '切换暗色模式', themeLight: '切换浅色模式',
     refreshNow: '立即更新', refreshTitle: '立即更新数据',
@@ -163,7 +163,7 @@ const I18N = {
     wechatPay: '微信支付', alipay: '支付宝', scanTip: '打开对应 App 扫码',
   },
   en: {
-    appName: 'KongAI Trending', tagline: 'Real-time global open source rankings',
+    appName: 'AI Find', tagline: 'Real-time global open source rankings',
     searchPlaceholder: 'Search name, intro, tags…', clearSearch: 'Clear search',
     langLabel: 'Interface language', themeDark: 'Switch to dark mode', themeLight: 'Switch to light mode',
     refreshNow: 'Update now', refreshTitle: 'Refresh data now',
@@ -178,9 +178,9 @@ const I18N = {
     dlPause: 'Pause', dlResume: 'Resume', dlDelete: 'Delete', dlPaused: 'Paused', dlDeleted: 'Deleted',
     dlQuickDone: 'Downloaded', dlQuickFail: 'Download failed: {0}',
     loadMore: 'Load more ({0} left)', selfLabel: 'This app', sortByTime: 'Newest', sortByStars: 'By stars', starOnGithub: '⭐ Star on GitHub', dlReleaseDownloading: 'Downloading release package', dlSourceFallback: 'No release package — downloading source instead', actDownload: 'Download', actCompare: 'Compare', actWatch: 'Notify', actWatched: 'Notifying',
-    selfIntro: 'KongAI Trending — an open-source project decision workbench by KongAI.',
-    selfDetail: 'KongAI Trending is a desktop tool by KongAI for discovering, filtering and comparing open-source projects, with global rankings, six languages, live heat and a built-in ultra-fast downloader.',
-    selfAi: '【What it is】KongAI Trending desktop workbench.【Best for】Developers and open-source fans.【Learning curve】Install and run.【Risk notes】For learning and personal use only; commercial use prohibited.',
+    selfIntro: 'AI Find — an open-source project decision workbench by KongAI.',
+    selfDetail: 'AI Find is a desktop tool by KongAI for discovering, filtering and comparing open-source projects, with global rankings, six languages, live heat and a built-in ultra-fast downloader.',
+    selfAi: '【What it is】AI Find desktop workbench.【Best for】Developers and open-source fans.【Learning curve】Install and run.【Risk notes】For learning and personal use only; commercial use prohibited.',
 
     aboutUs: 'About Us ⓘ', donate: 'Support Us ❤️',
     tab_stars: 'Stars', tab_downloads: 'Downloads', tab_rising: 'Trending', tab_new: 'New',
@@ -565,8 +565,8 @@ const I18N = {
     dlPause: 'Pause', dlResume: 'Reprendre', dlDelete: 'Supprimer', dlPaused: 'En pause', dlDeleted: 'Supprimé',
     dlQuickDone: 'Téléchargé', dlQuickFail: 'Échec du téléchargement : {0}',
     loadMore: 'Charger plus ({0} restants)', selfLabel: 'Cette app', sortByTime: 'Plus récents', sortByStars: 'Par étoiles', starOnGithub: '⭐ Star sur GitHub', dlReleaseDownloading: 'Téléchargement du paquet', dlSourceFallback: 'Aucun paquet de version — téléchargement des sources', actDownload: 'Télécharger', actCompare: 'Comparer', actWatch: 'Alerter', actWatched: 'Actif',
-    selfIntro: 'KongAI Trending — un poste de décision pour projets open-source par KongAI.',
-    selfDetail: 'KongAI Trending est un outil de bureau pour découvrir, filtrer et comparer des projets open-source : classements mondiaux, six langues, chaleur en direct et téléchargeur ultra-rapide intégré.',
+    selfIntro: 'AI Find — un poste de décision pour projets open-source par KongAI.',
+    selfDetail: 'AI Find est un outil de bureau pour découvrir, filtrer et comparer des projets open-source : classements mondiaux, six langues, chaleur en direct et téléchargeur ultra-rapide intégré.',
     selfAi: '【Qu’est-ce que c’est】Poste de travail KongAI.【Pour qui】Développeurs et passionnés d’open-source.【Prise en main】Installer et lancer.【Risques】Usage personnel et apprentissage uniquement, usage commercial interdit.',
 
     aboutUs: 'À propos ⓘ', donate: 'Nous soutenir ❤️',
@@ -694,8 +694,8 @@ const I18N = {
     dlPause: 'Пауза', dlResume: 'Продолжить', dlDelete: 'Удалить', dlPaused: 'Приостановлено', dlDeleted: 'Удалено',
     dlQuickDone: 'Загружено', dlQuickFail: 'Ошибка загрузки: {0}',
     loadMore: 'Показать ещё (осталось {0})', selfLabel: 'Это приложение', sortByTime: 'Новые', sortByStars: 'По звёздам', starOnGithub: '⭐ Поставить Star на GitHub', dlReleaseDownloading: 'Загрузка установочного пакета', dlSourceFallback: 'Нет установочного пакета — загружаются исходники', actDownload: 'Скачать', actCompare: 'Сравнить', actWatch: 'Уведомить', actWatched: 'Включено',
-    selfIntro: 'KongAI Trending — рабочее место для решений по открытым проектам от KongAI.',
-    selfDetail: 'KongAI Trending — настольный инструмент для поиска, фильтрации и сравнения open-source проектов: общий рейтинг, шесть языков, актуальная теплота и встроенный сверхбыстрый загрузчик.',
+    selfIntro: 'AI Find — рабочее место для решений по открытым проектам от KongAI.',
+    selfDetail: 'AI Find — настольный инструмент для поиска, фильтрации и сравнения open-source проектов: общий рейтинг, шесть языков, актуальная теплота и встроенный сверхбыстрый загрузчик.',
     selfAi: '【是什么】Рабочее место KongAI для open-source.【适合谁】Разработчикам и любителям open-source.【上手门槛】Установить и запустить.【风险提示】Только для обучения и личного использования, коммерческое использование запрещено.',
 
     aboutUs: 'О нас ⓘ', donate: 'Поддержать ❤️',
@@ -813,6 +813,98 @@ const I18N = {
  * 数据源（intro/detail/aiSummary）只有中文精准文案，非中文语种用下列模板即时生成，
  * 不依赖在线翻译、不改缓存结构。中文继续用种子库/后端的精准内容。
  */
+// 榜单非中文详情的功能特性：英文 topic 关键词 → 五语特性短语。
+// 顺序 [en, ko, ja, fr, ru]，与 LANGS 中非中文顺序一致。
+const GEN_FEAT = [
+  [/ai|llm|agent|machine|learning|GPT|大模型|智能体/i, [
+    ['Task automation and model calls', 'Context and prompt management', 'API integration', 'Result visualization'],
+    ['작업 자동화 및 모델 호출', '컨텍스트·프롬프트 관리', 'API 연동', '결과 시각화'],
+    ['タスク自動化とモデル呼び出し', 'コンテキスト・プロンプト管理', 'API連携', '結果の可視化'],
+    ['Automatisation des tâches et appels de modèles', 'Gestion du contexte et des prompts', 'Intégration API', 'Visualisation des résultats'],
+    ['Автоматизация задач и вызовы моделей', 'Управление контекстом и запросами', 'Интеграция API', 'Визуализация результатов'],
+  ]],
+  [/dev(?!ops)|editor|code|programming|compiler|python|javascript|rust|\bgo\b|golang|java|开发|编程|编辑器/i, [
+    ['Code editing and autocompletion', 'Build and debug tooling', 'Dependency management', 'Plugin extensions'],
+    ['코드 편집·자동완성', '빌드·디버그 도구', '의존성 관리', '플러그인 확장'],
+    ['コード編集・自動補完', 'ビルド・デバッグ', '依存関係管理', 'プラグイン拡張'],
+    ['Édition et autocomplétion de code', 'Outils de build et débogage', 'Gestion des dépendances', 'Extensions par plugins'],
+    ['Редактирование и автодополнение кода', 'Сборка и отладка', 'Управление зависимостями', 'Расширения плагинов'],
+  ]],
+  [/web|frontend|react|vue|angular|browser|前端|网页/i, [
+    ['Component-based development', 'Routing and state management', 'Responsive layout', 'Production builds'],
+    ['컴포넌트 기반 개발', '라우팅·상태 관리', '반응형 레이아웃', '프로덕션 빌드'],
+    ['コンポーネント指向開発', 'ルーティング・状態管理', 'レスポンシブ対応', '本番ビルド'],
+    ['Dévelopment par composants', 'Routage et gestion d’état', 'Mise en page responsive', 'Builds de production'],
+    ['Компонентная разработка', 'Маршрутизация и состояние', 'Адаптивная вёрстка', 'Производственные сборки'],
+  ]],
+  [/database|sql|mysql|postgres|redis|mongo|数据库/i, [
+    ['Data modeling and SQL queries', 'Index optimization', 'Backup and recovery', 'Visual management'],
+    ['데이터 모델링·SQL 쿼리', '인덱스 최적화', '백업·복구', '시각적 관리'],
+    ['データモデリング・SQLクエリ', 'インデックス最適化', 'バックアップ・復元', 'ビジュアル管理'],
+    ['Modélisation et requêtes SQL', 'Optimisation des index', 'Sauvegarde et restauration', 'Gestion visuelle'],
+    ['Моделирование данных и SQL', 'Оптимизация индексов', 'Резервное копирование', 'Визуальное управление'],
+  ]],
+  [/security|pentest|vulnerab|hack|网络安全|渗透|漏洞/i, [
+    ['Vulnerability detection', 'Traffic analysis', 'Permission checks', 'Report export'],
+    ['취약점 탐지', '트래픽 분석', '권한 검사', '보고서 내보내기'],
+    ['脆弱性検出', 'トラフィック分析', '権限チェック', 'レポート出力'],
+    ['Détection des vulnérabilités', 'Analyse du trafic', 'Vérification des permissions', 'Export de rapports'],
+    ['Обнаружение уязвимостей', 'Анализ трафика', 'Проверка прав', 'Экспорт отчётов'],
+  ]],
+  [/devops|docker|kubernetes|k8s|container|monitor|continuous.integration|\bci\b|\bcd\b|运维|容器|监控/i, [
+    ['Automated build and deploy', 'Container orchestration', 'Monitoring and alerts', 'Configuration management'],
+    ['자동 빌드·배포', '컨테이너 오케스트레이션', '모니터링·알림', '구성 관리'],
+    ['自動ビルド・デプロイ', 'コンテナオーケストレーション', '監視・アラート', '構成管理'],
+    ['Build et déploiement automatiques', 'Orchestration de conteneurs', 'Surveillance et alertes', 'Gestion de la configuration'],
+    ['Автоматическая сборка и развёртывание', 'Оркестрация контейнеров', 'Мониторинг и оповещения', 'Управление конфигурацией'],
+  ]],
+  [/data|viz|chart|dashboard|analytics|数据|可视化/i, [
+    ['Chart drawing', 'Interactive dashboards', 'Data cleaning', 'Multi-format export'],
+    ['차트 그리기', '대화형 대시보드', '데이터 정제', '다양한 형식 내보내기'],
+    ['チャート描画', 'インタラクティブダッシュボード', 'データクレンジング', '複数形式エクスポート'],
+    ['Création de graphiques', 'Tableaux de bord interactifs', 'Nettoyage des données', 'Export multi-formats'],
+    ['Построение графиков', 'Интерактивные панели', 'Очистка данных', 'Экспорт в несколько форматов'],
+  ]],
+  [/note|markdown|wiki|doc|book|笔记|文档/i, [
+    ['Live preview editing', 'Backlinks and tags', 'Local-first storage', 'Multi-device sync'],
+    ['실시간 미리보기 편집', '백링크·태그', '로컬 우선 저장', '다중 기기 동기화'],
+    ['ライブプレビュー編集', 'バックリンク・タグ', 'ローカルファースト保存', 'マルチデバイス同期'],
+    ['Édition avec aperçu en direct', 'Liens rétrogrades et étiquettes', 'Stockage local prioritaire', 'Synchronisation multi-appareils'],
+    ['Редактирование с предпросмотром', 'Обратные ссылки и теги', 'Локальное хранение', 'Синхронизация между устройствами'],
+  ]],
+  [/awesome|resource|list|collection|curated|资源|合集|清单/i, [
+    ['Curated resource categories', 'Continuously updated links', 'Getting-started paths', 'Community maintained'],
+    ['엄선된 리소스 분류', '지속 업데이트 링크', '입문 가이드', '커뮤니티 유지관리'],
+    ['厳選されたリソース分類', '継続更新リンク', '入門ロードマップ', 'コミュニティ保守'],
+    ['Catégories de ressources sélectionnées', 'Liens régulièrement mis à jour', 'Parcours de démarrage', 'Maintenu par la communauté'],
+    ['Подборка категорий ресурсов', 'Постоянно обновляемые ссылки', 'Пути начала работы', 'Поддерживается сообществом'],
+  ]],
+  [/cli|terminal|shell|command|命令行|终端/i, [
+    ['Runs directly in terminal', 'Scriptable workflows', 'Low resource usage', 'Easy CI integration'],
+    ['터미널에서 직접 실행', '스크립트 자동화', '낮은 리소스 사용', 'CI 연동 용이'],
+    ['ターミナルで直接実行', 'スクリプト化対応', '低リソース使用', 'CI連携が容易'],
+    ['Exécution directe en terminal', 'Flux scriptables', 'Faible consommation de ressources', 'Intégration CI facile'],
+    ['Запуск прямо в терминале', 'Сценарии автоматизации', 'Низкое потребление ресурсов', 'Лёгкая интеграция с CI'],
+  ]],
+];
+const GEN_FEAT_LABEL = { en: 'Key features', ko: '기능 특징', ja: '機能特長', fr: 'Fonctionnalités', ru: 'Возможности' };
+function genFeatureText(topicStr, lang) {
+  const keys = String(topicStr || '').toLowerCase();
+  const i = ['en', 'ko', 'ja', 'fr', 'ru'].indexOf(lang);
+  if (i < 0) return '';
+  for (const [re, langs] of GEN_FEAT) {
+    if (re.test(keys)) return langs[i].slice(0, 4).join(lang === 'ja' ? '、' : lang === 'zh' ? '；' : '; ');
+  }
+  const fallback = [
+    ['Source available for review', 'Local deployment supported', 'Community maintained', 'See project page'],
+    ['소스 공개·검토 가능', '로컬 배포 지원', '커뮤니티 유지관리', '프로젝트 페이지 참고'],
+    ['ソース公開・レビュー可能', 'ローカル導入対応', 'コミュニティ保守', 'プロジェクトページ参照'],
+    ['Code source consultable', 'Déploiement local possible', 'Maintenu par la communauté', 'Voir la page du projet'],
+    ['Исходный код доступен', 'Поддержка локального развёртывания', 'Поддерживается сообществом', 'См. страницу проекта'],
+  ];
+  return fallback[i].slice(0, 4).join(lang === 'ja' ? '、' : '; ');
+}
+
 const I18N_GEN = {
   en: {
     introFallback: 'Open source project',
@@ -888,8 +980,8 @@ const I18N_GEN = {
 
 function parseAiZh(summary) {
   const s = String(summary || '');
-  const icoOf = { '是什么': '📌', '适合谁': '🎯', '上手门槛': '🪜', '风险提示': '⚠️' };
-  const re = /【(是什么|适合谁|上手门槛|风险提示)】/g;
+  const icoOf = { '是什么': '📌', '功能特性': '⚙️', '适合谁': '🎯', '上手门槛': '🪜', '风险提示': '⚠️' };
+  const re = /【(是什么|功能特性|适合谁|上手门槛|风险提示)】/g;
   const idxs = []; let m;
   while ((m = re.exec(s))) idxs.push({ label: m[1], index: m.index, end: m.index + m[0].length });
   if (!idxs.length) return s ? [{ ico: '🤖', label: '', content: s }] : [];
@@ -902,7 +994,14 @@ function parseAiZh(summary) {
 function localizedText(it) {
   if (!it) return { intro: '', detail: '', aiParts: [] };
   if (curLang === 'zh') {
-    return { intro: it.intro || '', detail: it.detail || '', aiParts: parseAiZh(it.aiSummary) };
+    const intro = it.intro || '';
+    return { intro, detail: it.detail || intro, aiParts: parseAiZh(it.aiSummary || ('【是什么】' + intro)) };
+  }
+  // 软件工具库：列表走精简版（只有短 intro），详情点开时按需补全；
+  // 未补全前用 intro 兜底，补全后 d.detail / d.aiParts 自然生效。
+  const d = it.i18n && it.i18n[curLang];
+  if (d && d.intro) {
+    return { intro: d.intro, detail: d.detail || d.intro, aiParts: d.aiParts || [] };
   }
   const G = I18N_GEN[curLang] || I18N_GEN.en;
   const topics = (Array.isArray(it.topicsEn) && it.topicsEn.length) ? it.topicsEn.slice(0, 3)
@@ -916,11 +1015,15 @@ function localizedText(it) {
   const level = high ? G.level.high : low ? G.level.low : G.level.mid;
   const deploy = G.needDeploy.test(topics.join(' ') + ' ' + lang);
   const risk = (h.zombie || it.noise) ? G.riskWarn : (!it.license ? G.riskLicense : G.riskDefault);
+  const featText = genFeatureText(topicStr, curLang);
+  const featLabel = GEN_FEAT_LABEL[curLang] || 'Key features';
+  const detailBase = G.detail(it.name || it.fullName || '', lang, topicStr, descEn, stars);
   return {
     intro: (descEn && !/[\u4e00-\u9fff]/.test(descEn)) ? descEn : G.introFallback,
-    detail: G.detail(it.name || it.fullName || '', lang, topicStr, descEn, stars),
+    detail: detailBase + (featText ? featLabel + ': ' + featText + '.' : ''),
     aiParts: [
       { ico: '📌', label: G.labels[0], content: G.what(it.name || it.fullName || '', lang, descEn) },
+      { ico: '⚙️', label: featLabel, content: featText || 'See project page for details.' },
       { ico: '🎯', label: G.labels[1], content: G.who(topicStr) },
       { ico: '🪜', label: G.labels[2], content: G.gate(level, deploy) },
       { ico: '⚠️', label: G.labels[3], content: risk },
@@ -1164,6 +1267,14 @@ function esc(s) {
   return String(s == null ? '' : s).replace(/[&<>"']/g, (c) =>
     ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 }
+/** 按当前语言显示条目名称：工具库优先用 nameI18n，其余条目沿用 cnName/name。 */
+function displayName(it) {
+  if (!it) return '';
+  const n = it.nameI18n || {};
+  if (curLang === 'zh') return it.cnName || n.zh || it.name || '';
+  if (curLang === 'en') return n.en || it.name || it.cnName || '';
+  return n[curLang] || it.name || it.cnName || '';
+}
 function signed(n) { n = Number(n) || 0; return (n > 0 ? '+' : '') + fmt(n); }
 function fmtToday(it) { const r = (Number(it.starsToday) || 0) + (Number(it.delta) || 0); return r > 0 ? '+' + fmt(r) : '—'; }
 function fileDate() { return new Date().toISOString().slice(0, 10); }
@@ -1311,9 +1422,9 @@ function selfMatches(q) {
 function selfEntry() {
   return {
     id: 'self', fullName: 'kongshipinpai/kongai-trending',
-    name: 'KongAI Trending', cnName: '孔爱-AI观测站',
+    name: 'AI Find', cnName: '孔爱-AI观测站',
     intro: t('selfIntro'), detail: t('selfDetail'),
-    descEn: 'KongAI Trending — open-source project decision workbench by KongAI.',
+    descEn: 'AI Find — open-source project decision workbench by KongAI.',
     aiSummary: t('selfAi'),
     lang: 'JavaScript', langEn: 'JavaScript', license: 'KNCL',
     topics: ['排行榜', '桌面应用', '开源'], topicsEn: ['leaderboard', 'desktop', 'open-source'],
@@ -1336,7 +1447,7 @@ function collectList() {
       const key = itemKey(it).toLowerCase();
       if (seen.has(key)) return;
       const hay = [it.cnName, it.name, it.fullName, it.intro, it.detail, it.lang,
-        (it.topics || []).join(' '), (it.desc || '')].join(' ').toLowerCase();
+        (it.topics || []).join(' '), (it.desc || ''), (it._search || '')].join(' ').toLowerCase();
       if (hay.indexOf(q) >= 0) {
         seen.add(key); const c = Object.assign({}, it); c._catName = catName; list.push(c);
       }
@@ -1461,8 +1572,8 @@ function detailSparkBlock(it) {
 function renderAiSummary(summary) {
   const s = String(summary || '');
   if (!s) return '<div class="ai-line"><span class="ai-ico">📝</span><span>' + t('noAi') + '</span></div>';
-  const icoOf = { '是什么': '📌', '适合谁': '🎯', '上手门槛': '🪜', '风险提示': '⚠️' };
-  const re = /【(是什么|适合谁|上手门槛|风险提示)】/g;
+  const icoOf = { '是什么': '📌', '功能特性': '⚙️', '适合谁': '🎯', '上手门槛': '🪜', '风险提示': '⚠️' };
+  const re = /【(是什么|功能特性|适合谁|上手门槛|风险提示)】/g;
   const idxs = []; let m;
   while ((m = re.exec(s))) idxs.push({ label: m[1], index: m.index, end: m.index + m[0].length });
   if (!idxs.length) return `<div class="ai-line"><span class="ai-ico">🤖</span><span>${esc(s)}</span></div>`;
@@ -1562,7 +1673,7 @@ function renderBoard() {
     return `<div class="rank-item" data-idx="${i}">
       <div class="rank-no">${i + 1}</div>
       <div class="rank-main">
-        <div class="rank-name">${esc(curLang === 'zh' ? (it.cnName || it.name) : (it.name || it.cnName))}${(curLang === 'zh' && it.cnName && it.name && it.cnName.toLowerCase() !== String(it.name).toLowerCase()) ? `<span class="tiny">${esc(it.name)}</span>` : ''}${curLang !== 'zh' && it.cnName && it.name && it.cnName.toLowerCase() !== String(it.name).toLowerCase() ? '' : ''}${catTag}${ageTag}${noiseTag}${velBadge}${commBadge}</div>
+        <div class="rank-name">${esc(displayName(it))}${(curLang === 'zh' && it.cnName && it.name && it.cnName.toLowerCase() !== String(it.name).toLowerCase()) ? `<span class="tiny">${esc(it.name)}</span>` : ''}${curLang !== 'zh' && it.cnName && it.name && it.cnName.toLowerCase() !== String(it.name).toLowerCase() ? '' : ''}${catTag}${ageTag}${noiseTag}${velBadge}${commBadge}</div>
         <div class="rank-intro">${esc(localizedText(it).intro)}</div>
         <div class="rank-tags">${langTag}${tags}</div>
       </div>
@@ -1660,6 +1771,20 @@ function contributorsBlock(list) {
 }
 function openDetail(it) {
   lastDetailItem = it;
+  // 软件工具库列表是精简版（126MB→5MB），点开详情时按需取完整介绍。
+  // Object.assign 只补字段不换对象引用，收藏/对比/刷新逻辑仍指向同一条目。
+  if (it && it.__slim && it.source && it.__detailLoaded !== true) {
+    if (it.__detailLoaded !== 'loading') {
+      it.__detailLoaded = 'loading';
+      api('/api/sources/item?id=' + encodeURIComponent(it.id)).then((full) => {
+        if (full && full.ok && full.item) {
+          Object.assign(it, full.item);
+          it.__detailLoaded = true;
+          if (lastDetailItem === it) openDetail(it);
+        } else { it.__detailLoaded = false; }
+      }).catch(() => { it.__detailLoaded = false; });
+    }
+  }
   const rise = (Number(it.starsToday) || 0) + (Number(it.delta) || 0);
   const url = String(it.url || '');
   const full = String(it.fullName || '');
@@ -1667,9 +1792,9 @@ function openDetail(it) {
   const est2 = it.risingEstimated ? '（' + t('estimated') + '）' : '';
   $('modalBody').innerHTML = `
     <div class="detail-head">
-      <div class="detail-mark">${esc((it.cnName || it.name || '?').slice(0, 1))}</div>
+      <div class="detail-mark">${esc((displayName(it) || '?').slice(0, 1))}</div>
       <div class="detail-title">
-        <h2>${esc(curLang === 'zh' ? (it.cnName || it.name) : (it.name || it.cnName))}</h2>
+        <h2>${esc(displayName(it))}</h2>
         <div class="sub">${esc(it.fullName)}${curLang === 'zh' && it.cnName && it.name && it.cnName.toLowerCase() !== String(it.name).toLowerCase() ? ' · ' + esc(it.name) : ''} · ${esc(localizedText(it).intro)}</div>
       </div>
     </div>
@@ -2027,7 +2152,7 @@ function toggleCompare(it) {
 function renderCompareBar() {
   const bar = $('compareBar'); if (!bar) return;
   bar.hidden = compareList.length === 0;
-  const nameOf = (it) => it ? (it.cnName || it.name || itemKey(it)) : t('notSelected');
+  const nameOf = (it) => it ? (displayName(it) || itemKey(it)) : t('notSelected');
   const s1 = $('cbSlot1'), s2 = $('cbSlot2');
   s1.textContent = nameOf(compareList[0]); s1.classList.toggle('filled', !!compareList[0]);
   s2.textContent = nameOf(compareList[1]); s2.classList.toggle('filled', !!compareList[1]);
@@ -2090,7 +2215,7 @@ function exportImage() {
     ctx.fillStyle = '#5b6b7b'; ctx.font = '13px sans-serif'; ctx.textAlign = 'left';
     ctx.fillText(String(i + 1).padStart(2, '0'), 24, y + 25);
     ctx.fillStyle = '#1f2d3d'; ctx.font = 'bold 14px "Microsoft YaHei",sans-serif';
-    ctx.fillText(String(it.cnName || it.name || '').slice(0, 26), 64, y + 25);
+    ctx.fillText(String(displayName(it) || '').slice(0, 26), 64, y + 25);
     ctx.textAlign = 'right';
     ctx.fillStyle = '#3e9be8'; ctx.font = '13px sans-serif';
     ctx.fillText(fmt(it.stars) + ' ★', W - 150, y + 25);
@@ -2251,29 +2376,60 @@ function startRefreshPolling() {
   btn.classList.add('busy'); btn.disabled = true;
   refreshDeadline = Date.now() + 260000; // 后端硬超时 240s，前端等待窗口必须更长，否则提前判失败
   setSync('', t('syncBgWait'));
+  // 两路更新完成后统一刷新视图：GitHub 主榜 + 软件工具库多源。
+  // 旧实现只拉 /api/boards，工具库一直是首屏那份旧缓存，用户会以为“更新没用”。
+  const refreshViews = async () => {
+    try {
+      const [fresh, src] = await Promise.all([
+        api('/api/boards'),
+        api('/api/sources/items')
+      ]);
+      if (fresh && fresh.ok && fresh.boards) {
+        DATA = fresh;
+        if (src && src.ok && Array.isArray(src.items) && src.items.length) {
+          DATA.categories = DATA.categories || [];
+          if (!DATA.categories.find((c) => c.id === '__tools__')) {
+            DATA.categories.push({ id: '__tools__', name: '软件工具库', nameEn: 'Software tools', nameKo: '소프트웨어 도구', nameJa: 'ソフトウェアツール', nameFr: 'Outils logiciels', nameRu: 'Инструменты', icon: '🧰', desc: 'winget / Scoop / Chocolatey / Repology / Gitee 可安装软件工具，收录更全', descEn: 'Installable tools from winget, Scoop, Chocolatey, Repology and Gitee' });
+          }
+          DATA.boards = DATA.boards || {};
+          DATA.boards.__tools__ = Object.assign({}, DATA.boards.__tools__, { stars: src.items });
+          window.__sourcesMeta = src.meta || {};
+        }
+        renderCats(); populateAll(); renderBoard();
+        applySync(fresh); checkOnboardAlerts();
+        return fresh;
+      }
+    } catch (e) {}
+    return null;
+  };
   const tick = async () => {
     let st = null;
     try { st = await api('/api/refresh-status'); } catch (e) {}
-    const done = st && st.running === false;
+    // 必须两路都停才算更新完成：只看主榜会在工具库还在后台抓时提前结束。
+    const done = st && st.running === false && st.sourcesRunning === false;
     const expired = Date.now() > refreshDeadline;
     if (done || expired || !st) {
       clearInterval(refreshTimer); refreshTimer = null;
       btn.classList.remove('busy'); btn.disabled = false;
       if (!st) { setSync('warn', t('syncBgUnavailable')); return; }
-      if (st.lastError) { setSync('warn', t('syncBgIncomplete')); return; }
-      try {
-        const fresh = await api('/api/boards');
-        if (fresh && fresh.ok && fresh.boards) {
-          DATA = fresh; renderCats(); populateAll(); renderBoard();
-          applySync(fresh); checkOnboardAlerts();
-          setSync('live', t('syncBgDone') + ' · ' + (fresh.updatedAt || t('syncJustNow')));
-        }
-      } catch (e) {
-        setSync('warn', t('syncRefreshFail'));
+      const fresh = await refreshViews();
+      if (!fresh) { setSync('warn', t('syncRefreshFail')); return; }
+      const errs = [];
+      if (st.lastError) errs.push('榜单');
+      if (st.sourcesLastError) errs.push('工具库');
+      if (errs.length) {
+        setSync('warn', t('syncBgIncomplete') + ' · ' + errs.join('/'));
+        $('notice').hidden = false;
+        $('notice').textContent = t('noticePrefix') + errs.join('/') + t('noticeSuffix');
+      } else {
+        setSync('live', t('syncBgDone') + ' · ' + (fresh.updatedAt || t('syncJustNow')));
       }
       return;
     }
-    setSync('', t('syncBgDots'));
+    const waiting = [];
+    if (st.running) waiting.push('榜单');
+    if (st.sourcesRunning) waiting.push('工具库');
+    setSync('', t('syncBgDots') + (waiting.length ? ' · ' + waiting.join('+') : ''));
   };
   refreshTimer = setInterval(tick, 2000);
   setTimeout(tick, 300);
@@ -2526,14 +2682,31 @@ function bind() {
     } catch { $('downloadPathTip').textContent = t('pathSaveFail'); }
   });
   if ($('downloadPathPick')) $('downloadPathPick').addEventListener('click', async () => {
-    $('downloadPathTip').textContent = '…';
+    const tip = $('downloadPathTip');
+    if (tip) tip.textContent = '…';
+    const apply = (p) => {
+      if (!p) return false;
+      if ($('downloadPathInput')) $('downloadPathInput').value = p;
+      if (tip) tip.textContent = t('pathPicked');
+      return true;
+    };
+    // 首选 Electron 原生目录对话框：路径直接是 UTF-8，中文文件夹名不乱码
+    try {
+      if (window.kongai && typeof window.kongai.pickDir === 'function') {
+        const r = await window.kongai.pickDir();
+        if (r && r.ok && r.path) { apply(r.path); return; }
+        if (r && r.canceled) { if (tip) tip.textContent = ''; return; }
+      }
+    } catch { /* 原生通道不可用时回退 HTTP */ }
+    // 兜底：本地服务 PowerShell 选目录（Base64 解码，兼容中文）
     try {
       const resp = await fetch('/api/pick-dir', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: '{}' });
       const r = await resp.json();
-      if (r && r.ok && r.path) { $('downloadPathInput').value = r.path; $('downloadPathTip').textContent = t('pathPicked'); }
-      else if (r && r.ok === false) $('downloadPathTip').textContent = t('pathPickFail');
-      else $('downloadPathTip').textContent = '';
-    } catch { $('downloadPathTip').textContent = t('pathPickFail'); }
+      if (r && r.ok && r.path) apply(r.path);
+      else if (r && r.canceled) { if (tip) tip.textContent = ''; }
+      else if (r && r.ok === false) { if (tip) tip.textContent = t('pathPickFail'); }
+      else if (tip) tip.textContent = '';
+    } catch { if (tip) tip.textContent = t('pathPickFail'); }
   });
   document.addEventListener('keydown', handleKey);
 }

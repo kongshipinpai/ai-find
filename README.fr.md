@@ -1,8 +1,8 @@
-# KongAI Trending (孔爱 · AI观测站)
+# AI Find (孔爱-AI观测站)
 
 <div align="center">
 
-<img src="screenshots/avatar-200.png" alt="KongAI Trending" width="110" />
+<img src="screenshots/avatar-200.png" alt="AI Find" width="110" />
 
 **15 000+ projets open source de GitHub, réunis dans un atelier local que vous pouvez filtrer, comparer et utiliser hors ligne.**
 
@@ -19,7 +19,7 @@
 </div>
 
 <div align="center">
-  <img src="screenshots/demo.gif" alt="Démo de KongAI Trending" width="800" />
+  <img src="screenshots/demo.gif" alt="Démo de AI Find" width="800" />
   <br/><sub>Démo : tous les projets → nouvelles arrivées → recherche → détails → bascule en 6 langues</sub>
 </div>
 
@@ -27,7 +27,7 @@
 
 ## Pourquoi l'utiliser (30 secondes)
 
-> GitHub Trending ne montre que « les 25 projets les plus chauds du jour ». KongAI Trending est une **carte de décision** que vous pouvez filtrer, comparer, enregistrer, consulter hors ligne et exporter.
+> GitHub Trending ne montre que « les 25 projets les plus chauds du jour ». AI Find est une **carte de décision** que vous pouvez filtrer, comparer, enregistrer, consulter hors ligne et exporter.
 
 - 📊 Classement global + 26 catégories × 7 classements, **10 000 entrées par classement**
 - 🆕 Nouveautés basées sur la vraie date de création GitHub (7 derniers jours), actualisées toutes les 10 minutes
@@ -39,7 +39,7 @@
 
 ## Présentation
 
-KongAI Trending est une **application de bureau locale** qui organise les projets open source de GitHub en 26 catégories et **7 classements** (Étoiles / Téléchargements / Tendance / Nouveautés / Hebdo / Mensuel / Étoiles montantes), 10 000 entrées par classement, 15 000+ projets au total, avec une interface en six langues et des résumés de projets.
+AI Find est une **application de bureau locale** qui organise les projets open source de GitHub en 26 catégories et **7 classements** (Étoiles / Téléchargements / Tendance / Nouveautés / Hebdo / Mensuel / Étoiles montantes), 10 000 entrées par classement, 15 000+ projets au total, avec une interface en six langues et des résumés de projets.
 
 Contrairement aux outils de tendance web, il s'installe sur votre machine : double-clic pour lancer, fonctionne hors ligne depuis le cache, et n'envoie aucune donnée personnelle. C'est un atelier complet **découvrir → filtrer → évaluer → favoriser → comparer → exporter**, pas un simple classement.
 

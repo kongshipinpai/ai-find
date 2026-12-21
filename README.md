@@ -1,8 +1,8 @@
-# 孔爱 · AI观测站 (KongAI Trending)
+# 孔爱-AI观测站 (AI Find)
 
 <div align="center">
 
-<img src="screenshots/avatar-200.png" alt="KongAI Trending" width="110" />
+<img src="screenshots/avatar-200.png" alt="AI Find" width="110" />
 
 **把 GitHub 上 15,000+ 个开源项目，装进一台可离线、可筛选、可对比的本地工作台。**
 
@@ -19,7 +19,7 @@
 </div>
 
 <div align="center">
-  <img src="screenshots/demo.gif" alt="孔爱 · AI观测站动态演示" width="800" />
+  <img src="screenshots/demo.gif" alt="孔爱-AI观测站动态演示" width="800" />
   <br/><sub>动态演示：全站总榜 → 每日新上架 → 全站搜索 → 项目详情 → 六语切换</sub>
 </div>
 
@@ -31,7 +31,7 @@
 
 GitHub Trending 只给你「今天最热的 25 个项目」；**AI观测站给你一整张可以筛选、对比、收藏、离线查看、一键导出的开源项目决策地图**。
 
-| 你遇到的问题 | 网页版趋势工具 | 孔爱 · AI观测站 |
+| 你遇到的问题 | 网页版趋势工具 | 孔爱-AI观测站 |
 | --- | --- | --- |
 | 榜单太短，看不过来 | 只有日榜，条数受限 | 全站总榜 + 26 分类 × 7 榜，**每榜稳定 10,000 条** |
 | 想找刚冒头的新项目 | 基本看不到 | 每日新上架榜，按真实创建日期抓最近 7 天 |
@@ -117,7 +117,7 @@ GitHub Trending 只给你「今天最热的 25 个项目」；**AI观测站给�
 
 ## 🚀 快速开始（3 分钟）
 
-1. 打开 [Releases](https://github.com/kongshipinpai/kongai-trending/releases)，下载 Windows 安装包 `KongAI-Trending-Setup-v1.0.0.exe`（Gitee 发行版提供三分卷，见 Release 内合并说明）。
+1. 打开 [Releases](https://github.com/kongshipinpai/kongai-trending/releases)，下载 Windows 安装包 `AI-Find-Setup-v1.0.0.exe`（Gitee 发行版提供三分卷，见 Release 内合并说明）。
 2. 双击安装，按向导选择目录。**无需注册、无需卡密、不设一机一码。**
 3. 首次启动自动拉取 26 个分类的全球榜单，约 30~60 秒；随后读本地缓存秒开。
 4. 数据超过 10 分钟会在后台静默刷新，也可点右上角「立即更新」手动刷新。

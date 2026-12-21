@@ -1,4 +1,4 @@
-# 孔爱 · AI观测站 — GitHub 增长运营方案
+# 孔爱-AI观测站 — GitHub 增长运营方案
 
 > 目标：90 天内从 0 → 100 Star，建立可持续的自然增长通道。
 > 本方案只针对 GitHub 仓库与开源社区，**不含官网改动**。
@@ -81,13 +81,13 @@
 
 **Show HN** 标题：
 
-> Show HN: KongAI Trending – a local, six-language workbench to discover 15,000+ open-source projects
+> Show HN: AI Find – a local, six-language workbench to discover 15,000+ open-source projects
 
 首条评论（自己发，置顶）：
 
 > Hi HN — I built this because GitHub Trending only shows 25 repos a day and I kept losing good projects.
 >
-> KongAI Trending is a local desktop app that organizes 15,000+ GitHub projects into an all-projects board plus 26 categories × 7 rankings (10,000 rows each). It supports six languages, works offline from cache, uses real daily/weekly/monthly gains from the open-source GitHub Trending API plus GitHub Archive `WatchEvent`, and has a built-in downloader that prefers Release installers over source zips.
+> AI Find is a local desktop app that organizes 15,000+ GitHub projects into an all-projects board plus 26 categories × 7 rankings (10,000 rows each). It supports six languages, works offline from cache, uses real daily/weekly/monthly gains from the open-source GitHub Trending API plus GitHub Archive `WatchEvent`, and has a built-in downloader that prefers Release installers over source zips.
 >
 > Free, no signup, no license key. Windows installer and source available here: https://github.com/kongshipinpai/kongai-trending
 >
@@ -108,7 +108,7 @@
 - **Awesome Lists**：搜 `awesome-github-tools` / `awesome-open-source-tools` / `awesome-developer-tools`，按贡献指南提 PR，只加一行，写清楚一句价值。
 - **GitHub20K**：提交项目，争取被收录进每日推荐。
 - **Console.dev**：提交开发者工具简报。
-- **Product Hunt**：标题 `KongAI Trending — 开源项目决策工作台`，配 Social Preview 图与 GIF。
+- **Product Hunt**：标题 `AI Find — 开源项目决策工作台`，配 Social Preview 图与 GIF。
 - **Star-History / OSS Insight**：生成 star 曲线图，用于里程碑庆祝贴。
 
 ---

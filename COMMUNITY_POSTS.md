@@ -1,4 +1,4 @@
-# 孔爱 · AI观测站 — 各平台发布文案（一键复制版）
+# 孔爱-AI观测站 — 各平台发布文案（一键复制版）
 
 > 仓库：https://github.com/kongshipinpai/kongai-trending
 > 每条都是**完整成文**，复制后按平台语气微调即可发布。
@@ -35,7 +35,7 @@
 
 > GitHub Trending 每天只给你 25 个项目，看完就没了。想做技术选型的时候，还得自己去搜、去翻 Releases、去对比 star 曲线——一套流程下来，半天就没了。
 >
-> 我做了个桌面工具解决这个问题：**孔爱 · AI观测站（KongAI Trending）**。
+> 我做了个桌面工具解决这个问题：**孔爱-AI观测站（AI Find）**。
 >
 > #### 它能干什么
 >
@@ -78,7 +78,7 @@
 
 > 自己平时找开源项目做选型，总觉得 GitHub Trending 太短（一天 25 个），各种趋势网站又都是英文、条数受限、还要联网。
 >
-> 所以做了个本地桌面工具：孔爱 · AI观测站。
+> 所以做了个本地桌面工具：孔爱-AI观测站。
 >
 > - 全站总榜 15,000+ 项目，26 个分类，每榜 1 万条
 > - 星标 / 下载 / 飙升 / 新上架 / 周 / 月 / 黑马 7 个榜单
@@ -138,7 +138,7 @@
 
 ### 回答
 
-> 有，推荐我自己做的 **孔爱 · AI观测站**（开源免费）。
+> 有，推荐我自己做的 **孔爱-AI观测站**（开源免费）。
 >
 > GitHub Trending 的问题是：只有日榜 25 条，看完就没了；想做选型还得自己去搜、翻 Releases、对比 star 曲线。
 >
@@ -161,13 +161,13 @@
 
 ### Title
 
-Show HN: KongAI Trending – a local, six-language workbench to discover 15,000+ open-source projects
+Show HN: AI Find – a local, six-language workbench to discover 15,000+ open-source projects
 
 ### First comment（自己发，置顶）
 
 > Hi HN — I built this because GitHub Trending only shows 25 repos a day and I kept losing good projects.
 >
-> KongAI Trending is a local desktop app that organizes 15,000+ GitHub projects into an all-projects board plus 26 categories × 7 rankings (10,000 rows each). It supports six languages, works offline from cache, uses real daily/weekly/monthly gains from the open-source GitHub Trending API plus GitHub Archive `WatchEvent`, and has a built-in downloader that prefers Release installers over source zips.
+> AI Find is a local desktop app that organizes 15,000+ GitHub projects into an all-projects board plus 26 categories × 7 rankings (10,000 rows each). It supports six languages, works offline from cache, uses real daily/weekly/monthly gains from the open-source GitHub Trending API plus GitHub Archive `WatchEvent`, and has a built-in downloader that prefers Release installers over source zips.
 >
 > Free, no signup, no license key. Windows installer and source available here: https://github.com/kongshipinpai/kongai-trending
 >
@@ -185,7 +185,7 @@ I Built a Local Workbench to Find Open-Source Projects Before They Trend
 
 > GitHub Trending gives you 25 repos a day. That's it. If you're doing technical selection, you still have to search, dig through Releases, and compare star curves — half a day gone.
 >
-> So I built **KongAI Trending**, a local desktop workbench.
+> So I built **AI Find**, a local desktop workbench.
 >
 > #### Three scenarios
 >
@@ -224,7 +224,7 @@ I built a local tool that turns 15,000+ GitHub repos into a filterable decision 
 
 > GitHub Trending only shows 25 repos daily. I wanted something for actual technical selection — filter by category/language/license, compare candidates side by side, work offline.
 >
-> KongAI Trending does that: all-projects board + 26 categories × 7 rankings (10k rows each), six-language UI and summaries, real daily / weekly / monthly gains from the open-source GitHub Trending API and GitHub Archive WatchEvent, built-in downloader that prefers Release installers over source zips.
+> AI Find does that: all-projects board + 26 categories × 7 rankings (10k rows each), six-language UI and summaries, real daily / weekly / monthly gains from the open-source GitHub Trending API and GitHub Archive WatchEvent, built-in downloader that prefers Release installers over source zips.
 >
 > Free, no signup, Windows installer + source: https://github.com/kongshipinpai/kongai-trending
 >
@@ -236,7 +236,7 @@ I built a local tool that turns 15,000+ GitHub repos into a filterable decision 
 
 ### Tagline
 
-KongAI Trending — 开源项目决策工作台
+AI Find — 开源项目决策工作台
 
 ### Description
 
@@ -252,7 +252,7 @@ KongAI Trending — 开源项目决策工作台
 
 ### First comment
 
-> Hey Product Hunt! I'm the maker of KongAI Trending. I built it because GitHub Trending only shows 25 repos a day and I kept losing good projects. Would love your feedback — especially on the data pipeline and the six-language design.
+> Hey Product Hunt! I'm the maker of AI Find. I built it because GitHub Trending only shows 25 repos a day and I kept losing good projects. Would love your feedback — especially on the data pipeline and the six-language design.
 
 ---
 
@@ -260,7 +260,7 @@ KongAI Trending — 开源项目决策工作台
 
 ### 标题
 
-Add KongAI Trending
+Add AI Find
 
 ### 正文
 
@@ -286,7 +286,7 @@ Add KongAI Trending
 >
 > GitHub Trending 每天只给你 25 个项目。做技术选型时，这远远不够。
 >
-> 我做了个桌面工具：**孔爱 · AI观测站**。
+> 我做了个桌面工具：**孔爱-AI观测站**。
 >
 > 它把 15,000+ 个项目整理成一张决策地图：全站总榜 + 26 分类 × 7 榜，每榜 1 万条；每日新上架按真实创建日期抓；飙升/周/月榜抄 GitHub Trending 开源实现 API，日/周/月真实 `change`，Archive `WatchEvent` 兜底；六语种界面 + 六语种解读；本地缓存断网可看；内置下载器自动挑 Release 安装包；支持 CSV / JSON / PNG 导出和飞书 / 钉钉 / Slack Webhook。
 >

@@ -1,8 +1,8 @@
-# 孔愛AI観測所 (KongAI Trending)
+# 孔愛AI観測所 (AI Find)
 
 <div align="center">
 
-<img src="screenshots/avatar-200.png" alt="KongAI Trending" width="110" />
+<img src="screenshots/avatar-200.png" alt="AI Find" width="110" />
 
 **GitHub の 15,000+ オープンソースプロジェクトを、絞り込み・比較・オフライン閲覧までできるローカルワークベンチに。**
 
@@ -19,7 +19,7 @@
 </div>
 
 <div align="center">
-  <img src="screenshots/demo.gif" alt="KongAI Trending デモ" width="800" />
+  <img src="screenshots/demo.gif" alt="AI Find デモ" width="800" />
   <br/><sub>デモ：全プロジェクト → 新着 → 検索 → 詳細 → 6言語切り替え</sub>
 </div>
 

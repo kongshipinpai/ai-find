@@ -2,7 +2,7 @@
   "name": "kongai-ai-observatory",
   "version": "1.0.0",
   "private": true,
-  "description": "孔爱-AI观测站 (KongAI Trending): 26 类 × 7 榜的 GitHub 开源项目决策工作台，六语种桌面应用 / KongAI Trending: a 6-language desktop workbench for discovering open-source projects",
+  "description": "孔爱-AI观测站 (AI Find): 26 类 × 7 榜的 GitHub 开源项目决策工作台，六语种桌面应用 / AI Find: a 6-language desktop workbench for discovering open-source projects",
   "main": "desktop/main.js",
   "keywords": ["kongai", "observatory", "github", "trending", "open-source", "ranking", "ai"],
   "homepage": "https://kongai.kongshi.vip",

@@ -29,6 +29,23 @@ ipcMain.handle('kongai:open-path', async (_e, p) => {
   }
 });
 
+// 选择下载保存目录：必须用 Electron 原生对话框。
+// 原先走 PowerShell Write-Output，中文 Windows 下按 OEM/GBK 代码页输出，
+// Node 按 UTF-8 解码会把「下载/孔爱观测站」变成乱码；原生 dialog 直接返回 UTF-8 字符串。
+ipcMain.handle('kongai:pick-dir', async () => {
+  try {
+    if (!win) return { ok: false, error: '窗口未就绪' };
+    const r = await dialog.showOpenDialog(win, {
+      title: '选择下载保存目录',
+      properties: ['openDirectory', 'createDirectory'],
+    });
+    if (r.canceled || !r.filePaths || !r.filePaths.length) return { ok: false, canceled: true };
+    return { ok: true, path: r.filePaths[0] };
+  } catch (e) {
+    return { ok: false, error: String(e && e.message || e) };
+  }
+});
+
 const BASE_PORT = Number(process.env.OBS_PORT || 18788);
 let PORT = BASE_PORT;
 let APP_URL = 'http://127.0.0.1:' + PORT;
@@ -89,7 +106,7 @@ function createWindow() {
     height: 820,
     minWidth: 980,
     minHeight: 620,
-    title: '孔爱-AI观测站 · KongAI Trending',
+    title: '孔爱-AI观测站 · AI Find',
     icon: path.join(__dirname, '..', 'build', 'icon.ico'),
     backgroundColor: '#f4f7fc',
     show: false,

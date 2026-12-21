@@ -54,12 +54,23 @@ const BUILD_HARD_TIMEOUT = 240000;
 
 let sourcesBuilding = null; // 多源融合层刷新的 Promise，防并发
 let sourcesLastAt = 0;
+let sourcesLastError = '';  // 多源刷新最近一次错误（成功为空）
 /** 后台刷新多源融合层（winget/scoop/chocolatey/repology/gitee）；失败自动回退缓存。 */
 function startSourcesRefresh(force) {
   if (sourcesBuilding) return false;
+  sourcesLastError = '';
   sourcesBuilding = sources.refresh({ force: !!force })
-    .then((r) => { sourcesBuilding = null; sourcesLastAt = Date.now(); return r; })
-    .catch((e) => { sourcesBuilding = null; return { ok: false, error: String(e && e.message || e) }; });
+    .then((r) => {
+      sourcesBuilding = null;
+      sourcesLastAt = Date.now();
+      if (r && r.ok === false) sourcesLastError = String(r.error || '多源刷新失败');
+      return r;
+    })
+    .catch((e) => {
+      sourcesBuilding = null;
+      sourcesLastError = String(e && e.message || e);
+      return { ok: false, error: sourcesLastError };
+    });
   return true;
 }
 
@@ -98,24 +109,15 @@ function safeBuild(force) {
 }
 
 /** 榜单瘦身：每个分类只下发一份去重后的 stars 全量条目，其余榜单由前端按字段重排。
- *  原来 6 榜全发，258MB 响应把首屏和切分类拖死；瘦身后约 30MB。 */
+ *  原来 6 榜全发，258MB 响应把首屏和切分类拖死；瘦身后约 30MB。
+ *  __all__ 也必须只发 stars：前端 boardList() 已能派生 week/month/velocity/downloads/rising，
+ *  再发六榜等于同一批条目重复 6 份（实测 100MB），点更新后重传一次就卡一次。 */
 function slimBoards(data) {
   if (!data || !data.boards) return data || {};
   const boards = {};
   for (const k of Object.keys(data.boards)) {
     const b = data.boards[k] || {};
-    // 全站总榜保留完整六榜（周/月/黑马供 API 契约与外部消费）；
-    // 分类榜只传 stars，其余榜由前端 boardList() 现场排序派生，避免响应体翻倍。
-    boards[k] = k === '__all__'
-      ? {
-          stars: b.stars || [],
-          downloads: b.downloads || [],
-          rising: b.rising || [],
-          week: b.week || [],
-          month: b.month || [],
-          velocity: b.velocity || [],
-        }
-      : { stars: b.stars || [] };
+    boards[k] = { stars: b.stars || [] };
   }
   return Object.assign({}, data, { boards });
 }
@@ -176,12 +178,20 @@ const server = http.createServer(async (req, res) => {
       return sendJSON(res, 200, Object.assign({ ok: true, refreshing: !!sourcesBuilding }, sources.status()));
     }
     if (pathOnly === '/api/sources/items') {
-      // 融合后的全量软件工具条目（供前端"软件工具库"视图/搜索消费）
-      // force=1 时后台触发全源刷新，本次仍先返回缓存（秒开），前端下次轮询拿新数据
+      // 融合后的软件工具条目（列表精简版）：只下发名称+短简介，约 5MB。
+      // 原来全量下发 16710 条六语长文达 126MB，每次更新完成重传一遍把界面拖死。
+      // force=1 时后台触发全源刷新，本次仍先返回缓存（秒开），前端下次轮询拿新数据。
       const force = urlPath.indexOf('force=1') >= 0;
       if (force) startSourcesRefresh(true);
-      const m = sources.readMerged();
+      const m = sources.readSlim();
       return sendJSON(res, 200, Object.assign({ ok: true, refreshing: !!sourcesBuilding, total: m.items.length, ts: m.ts }, m));
+    }
+    if (pathOnly === '/api/sources/item') {
+      // 详情按需接口：点开某个工具才取完整介绍/AI解读/四语种详情，命中内存缓存。
+      const m = urlPath.match(/[?&]id=([^&]+)/);
+      const id = m ? decodeURIComponent(m[1]) : '';
+      const it = sources.getFullItem(id);
+      return sendJSON(res, 200, { ok: !!it, item: it });
     }
     if (pathOnly === '/api/realtime') {
       // 实时热度：GitHub Archive 真实 star 事件 + Trending，读缓存秒级返回；force=1 后台刷新
@@ -190,13 +200,18 @@ const server = http.createServer(async (req, res) => {
       return sendJSON(res, 200, realtime.getStatus());
     }
     if (pathOnly === '/api/refresh-status') {
-      // 前端轮询：是否还在更新、上轮结果，秒级返回，绝不触发抓取
+      // 前端轮询：是否还在更新、上轮结果，秒级返回，绝不触发抓取。
+      // 必须同时覆盖「GitHub 主榜」与「软件工具库多源」两路，否则用户点了更新
+      // 只看到主榜完成就以为全部好了，工具库其实还在后台抓或已经失败。
       const cached = github.readCache();
       return sendJSON(res, 200, {
         ok: true,
         running: !!building,
         startedAt: buildStarted || undefined,
         lastError: buildLastError || undefined,
+        sourcesRunning: !!sourcesBuilding,
+        sourcesLastAt: sourcesLastAt || undefined,
+        sourcesLastError: sourcesLastError || undefined,
         updatedAt: cached && cached.updatedAt,
         warnings: (cached && cached.warnings) || [],
       });
@@ -259,10 +274,18 @@ const server = http.createServer(async (req, res) => {
       return sendJSON(res, 200, { ok, downloadDir: s.downloadDir || '', defaultDir: path.join(os.homedir(), 'Downloads', '孔爱观测站下载') });
     }
     if (pathOnly === '/api/pick-dir' && req.method === 'POST') {
-      const ps = "Add-Type -AssemblyName System.Windows.Forms; $f = New-Object System.Windows.Forms.FolderBrowserDialog; $f.Description = '选择下载保存目录'; if ($f.ShowDialog() -eq 'OK') { Write-Output $f.SelectedPath }";
-      execFile('powershell.exe', ['-NoProfile', '-STA', '-Command', ps], { timeout: 120000, windowsHide: true }, (err, stdout) => {
-        const p = String(stdout || '').trim();
+      // PowerShell 5.1 的 Write-Output 按系统 OEM 代码页输出（中文 Windows = GBK），
+      // Node 侧按 UTF-8 解码会把中文目录名变成乱码。这里让 PowerShell 直接输出
+      // 路径 UTF-8 字节的 Base64，Node 按 base64→utf8 解码，彻底绕开代码页。
+      // 浏览器直接访问本应用时走这条兜底；Electron 内优先走原生 dialog IPC。
+      const ps = "Add-Type -AssemblyName System.Windows.Forms; $f = New-Object System.Windows.Forms.FolderBrowserDialog; $f.Description = '选择下载保存目录'; if ($f.ShowDialog() -eq 'OK') { Write-Output ([Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes($f.SelectedPath))) }";
+      execFile('powershell.exe', ['-NoProfile', '-STA', '-Command', ps], { timeout: 120000, windowsHide: true, encoding: 'utf8' }, (err, stdout) => {
+        let p = String(stdout || '').trim();
+        if (/^[A-Za-z0-9+/=\r\n]+$/.test(p) && p.length % 4 === 0) {
+          try { p = Buffer.from(p, 'base64').toString('utf8'); } catch {}
+        }
         if (err) return sendJSON(res, 200, { ok: false, error: String(err.message || err) });
+        if (!p) return sendJSON(res, 200, { ok: false, canceled: true });
         return sendJSON(res, 200, { ok: true, path: p });
       });
       return;

@@ -55,7 +55,7 @@ const EDGE = 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe';
   // 3) 填资料并保存
   try {
     await page.fill('#user_display_name', '孔爱 KONGAI');
-    await page.fill('#user_profile_bio', '孔爱 · AI观测站 — 把 15000+ 开源项目装进本地工作台，六语种、离线可用。免费 · 无注册 · 无卡密。');
+    await page.fill('#user_profile_bio', '孔爱-AI观测站 — 把 15000+ 开源项目装进本地工作台，六语种、离线可用。免费 · 无注册 · 无卡密。');
     await page.fill('#user_profile_blog', 'https://kongai.kongshi.vip');
     await page.fill('#user_profile_location', '中国 徐州');
     await page.getByRole('button', { name: 'Update profile' }).click({ timeout: 8000 });

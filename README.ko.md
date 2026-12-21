@@ -1,8 +1,8 @@
-# 콩애 AI 관측소 (KongAI Trending)
+# 콩애 AI 관측소 (AI Find)
 
 <div align="center">
 
-<img src="screenshots/avatar-200.png" alt="KongAI Trending" width="110" />
+<img src="screenshots/avatar-200.png" alt="AI Find" width="110" />
 
 **GitHub의 15,000+ 오픈소스 프로젝트를 필터·비교·오프라인 열람까지 되는 로컬 워크벤치에 담았습니다.**
 
@@ -19,7 +19,7 @@
 </div>
 
 <div align="center">
-  <img src="screenshots/demo.gif" alt="KongAI Trending 데모" width="800" />
+  <img src="screenshots/demo.gif" alt="AI Find 데모" width="800" />
   <br/><sub>데모: 전체 프로젝트 → 신규 등록 → 검색 → 상세 정보 → 6개 언어 전환</sub>
 </div>
 

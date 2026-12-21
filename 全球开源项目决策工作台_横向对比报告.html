@@ -159,7 +159,7 @@ footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);font-si
 <ol>
 <li><b class="ok">P0 · 补 Trending 抓取通道 —— 已完成</b>：抄 GitHub Trending 开源实现（MIT）的公开 API，日 / 周 / 月真实 <code>change</code> 三周期全有；实测 daily=14 / week=16 / month=18，注入 29 条真实 Trending 项目，过滤 sponsors 假仓库；Archive 真实事件流兜底，<code>hasTrend=true</code>、warnings 清空。</li>
 <li><b class="ok">P1 · 修 3 个验收脚本断言 —— 已完成</b>：去硬编码改结构性断言，并修好 playwright 路径与端口；<code>verify_realtime 13/13</code>、<code>GLOBAL_VERIFY_OK</code>、<code>FULL_VERIFY_OK</code>、<code>UPGRADE_VERIFY_OK</code>、<code>BOARD_SCOPE 6/6</code>。</li>
-<li><b class="ok">P1 · 官网补入口 —— 已完成</b>：孔爱官网已重新设计为蓝粉渐变 12 帧轮播并挂载 AI观测站，<code>/aiobs.html</code> 详情页 + <code>/download/KongAI-Trending-Setup-v1.0.0.exe</code> 302 中转已上线。</li>
+<li><b class="ok">P1 · 官网补入口 —— 已完成</b>：孔爱官网已重新设计为蓝粉渐变 12 帧轮播并挂载 AI观测站，<code>/aiobs.html</code> 详情页 + <code>/download/AI-Find-Setup-v1.0.0.exe</code> 302 中转已上线。</li>
 <li><b class="ok">P2 · 快照天数 —— 口径已统一</b>：代码上限 <code>SNAPSHOT_DAYS=90</code>，README「趋势曲线最长 90 天」即上限；<code>getSnapshotDays()</code> 返回已积累天数（当前 4 天，随使用增长），二者不矛盾。</li>
 <li><b class="ok">P2 · 文档口径 —— 已完成</b>：README/使用说明统一写「26 个真实分类 + 全站总榜」，验收断言允许 26 或 27，混淆消除。</li>
 <li><b class="ok">P3 · 数据规模 —— 边界已闭合</b>：LibHunt 站点非开源、无公开 API、无 sitemap、页面 403 反爬，无法全量抄；已核其公开榜单候选 10 项，其中 7 项（litellm / vllm / hermes-agent / mem0 / transformers / langchain / ollama）已在库，另 3 项按常规收录流程处理。我方定位为「质量解读型工作台」，与目录站不同赛道。</li>

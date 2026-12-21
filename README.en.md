@@ -1,8 +1,8 @@
-# KongAI Trending (孔爱 · AI观测站)
+# AI Find (孔爱-AI观测站)
 
 <div align="center">
 
-<img src="screenshots/avatar-200.png" alt="KongAI Trending" width="110" />
+<img src="screenshots/avatar-200.png" alt="AI Find" width="110" />
 
 **15,000+ open-source projects, packed into a local workbench you can filter, compare, and use offline.**
 
@@ -19,7 +19,7 @@
 </div>
 
 <div align="center">
-  <img src="screenshots/demo.gif" alt="KongAI Trending live demo" width="800" />
+  <img src="screenshots/demo.gif" alt="AI Find live demo" width="800" />
   <br/><sub>Live demo: All-projects board → New arrivals → Search → Details → Six-language switch</sub>
 </div>
 
@@ -29,9 +29,9 @@
 
 ## 🎯 Why it exists (30-second version)
 
-GitHub Trending shows you "today's 25 hottest repos". **KongAI Trending gives you a decision map you can filter, compare, bookmark, take offline, and export.**
+GitHub Trending shows you "today's 25 hottest repos". **AI Find gives you a decision map you can filter, compare, bookmark, take offline, and export.**
 
-| Your problem | Web trend tools | KongAI Trending |
+| Your problem | Web trend tools | AI Find |
 | --- | --- | --- |
 | Too few results | Daily only, capped | All-projects board + 26 categories × 7 rankings, **10,000 rows per board** |
 | Find brand-new projects | Almost impossible | New Arrivals board, real GitHub `created:` date, last 7 days |
@@ -103,7 +103,7 @@ Boards refresh every 10 minutes; live heat refreshes in the background every 10 
 
 ## 🚀 Quick start (3 minutes)
 
-1. Download `KongAI-Trending-Setup-v1.0.0.exe` from [Releases](https://github.com/kongshipinpai/kongai-trending/releases). The Gitee release provides a 3-part split — see the merge note there.
+1. Download `AI-Find-Setup-v1.0.0.exe` from [Releases](https://github.com/kongshipinpai/kongai-trending/releases). The Gitee release provides a 3-part split — see the merge note there.
 2. Run the installer. **No registration, no license key, no device binding.**
 3. First launch fetches 26 categories (about 30–60 seconds); the UI is usable while it loads.
 4. After that it opens instantly from cache and refreshes silently every 10 minutes, or press **Refresh now**.
