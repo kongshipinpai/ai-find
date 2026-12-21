@@ -7,14 +7,14 @@
 **GitHub의 15,000+ 오픈소스 프로젝트를 필터·비교·오프라인 열람까지 되는 로컬 워크벤치에 담았습니다.**
 
 [![License: 콩애 비상업 라이선스](https://img.shields.io/badge/license-NonCommercial-ff69b4.svg)](LICENSE)
-[![Platform](https://img.shields.io/badge/platform-Windows-0078D4.svg)](https://github.com/kongshipinpai/kongai-trending/releases)
-[![Version](https://img.shields.io/badge/version-v1.0.0-ff69b4.svg)](https://github.com/kongshipinpai/kongai-trending/releases)
-[![GitHub stars](https://img.shields.io/github/stars/kongshipinpai/kongai-trending?style=social)](https://github.com/kongshipinpai/kongai-trending/stargazers)
-[![Downloads](https://img.shields.io/github/downloads/kongshipinpai/kongai-trending/total?style=flat-square)](https://github.com/kongshipinpai/kongai-trending/releases)
+[![Platform](https://img.shields.io/badge/platform-Windows-0078D4.svg)](https://github.com/kongshipinpai/ai-find/releases)
+[![Version](https://img.shields.io/badge/version-v1.0.0-ff69b4.svg)](https://github.com/kongshipinpai/ai-find/releases)
+[![GitHub stars](https://img.shields.io/github/stars/kongshipinpai/ai-find?style=social)](https://github.com/kongshipinpai/ai-find/stargazers)
+[![Downloads](https://img.shields.io/github/downloads/kongshipinpai/ai-find/total?style=flat-square)](https://github.com/kongshipinpai/ai-find/releases)
 
 [中文](README.md) · [English](README.en.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Français](README.fr.md) · [Русский](README.ru.md)
 
-**· [📥 설치판 다운로드](https://github.com/kongshipinpai/kongai-trending/releases) · [🗺️ 로드맵](#-로드맵) · [🤝 기여하기](#-기여하기) · [💬 디스커션](https://github.com/kongshipinpai/kongai-trending/discussions) ·**
+**· [📥 설치판 다운로드](https://github.com/kongshipinpai/ai-find/releases) · [🗺️ 로드맵](#-로드맵) · [🤝 기여하기](#-기여하기) · [💬 디스커션](https://github.com/kongshipinpai/ai-find/discussions) ·**
 
 </div>
 
@@ -80,13 +80,13 @@
 
 ## 다운로드
 
-[Releases](https://github.com/kongshipinpai/kongai-trending/releases)에서 설치 프로그램을 받으세요. **영구 무료 — 회원가입, 라이선스 키, 기기 연결 없음.**
+[Releases](https://github.com/kongshipinpai/ai-find/releases)에서 설치 프로그램을 받으세요. **영구 무료 — 회원가입, 라이선스 키, 기기 연결 없음.**
 
 ## 소스에서 실행
 
 ```bash
-git clone https://github.com/kongshipinpai/kongai-trending.git
-cd kongai-trending
+git clone https://github.com/kongshipinpai/ai-find.git
+cd ai-find
 npm install
 node server.js        # http://127.0.0.1:18788
 npm start             # Electron 데스크톱 앱
@@ -109,14 +109,14 @@ GitHub는 프로젝트 다운로드 수를 공개하지 않습니다. "추정" �
 - [ ] 팀 워크스페이스와 공유 순위
 - [ ] 더 많은 플랫폼 설치판
 
-전체 기록은 [CHANGELOG.md](CHANGELOG.md), 기능 제안은 [Discussions](https://github.com/kongshipinpai/kongai-trending/discussions)에서.
+전체 기록은 [CHANGELOG.md](CHANGELOG.md), 기능 제안은 [Discussions](https://github.com/kongshipinpai/ai-find/discussions)에서.
 
 ## 기여하기
 
 이슈, 기능 제안, PR 모두 환영합니다. 먼저 [CONTRIBUTING.md](CONTRIBUTING.md)를 읽어 주세요.
 
-- 🐛 [버그 신고](https://github.com/kongshipinpai/kongai-trending/issues/new/choose)
-- 💡 [기능 제안](https://github.com/kongshipinpai/kongai-trending/discussions/categories/ideas)
+- 🐛 [버그 신고](https://github.com/kongshipinpai/ai-find/issues/new/choose)
+- 💡 [기능 제안](https://github.com/kongshipinpai/ai-find/discussions/categories/ideas)
 - ⭐ Star 도 가장 좋은 기여입니다.
 
 ## 사용 라이선스 (필독)

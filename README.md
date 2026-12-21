@@ -7,14 +7,14 @@
 **把 GitHub 上 15,000+ 个开源项目，装进一台可离线、可筛选、可对比的本地工作台。**
 
 [![License: 孔爱非商用许可](https://img.shields.io/badge/license-NonCommercial-ff69b4.svg)](LICENSE)
-[![Platform](https://img.shields.io/badge/platform-Windows-0078D4.svg)](https://github.com/kongshipinpai/kongai-trending/releases)
-[![Version](https://img.shields.io/badge/version-v1.0.0-ff69b4.svg)](https://github.com/kongshipinpai/kongai-trending/releases)
-[![GitHub stars](https://img.shields.io/github/stars/kongshipinpai/kongai-trending?style=social)](https://github.com/kongshipinpai/kongai-trending/stargazers)
-[![Downloads](https://img.shields.io/github/downloads/kongshipinpai/kongai-trending/total?style=flat-square)](https://github.com/kongshipinpai/kongai-trending/releases)
+[![Platform](https://img.shields.io/badge/platform-Windows-0078D4.svg)](https://github.com/kongshipinpai/ai-find/releases)
+[![Version](https://img.shields.io/badge/version-v1.0.0-ff69b4.svg)](https://github.com/kongshipinpai/ai-find/releases)
+[![GitHub stars](https://img.shields.io/github/stars/kongshipinpai/ai-find?style=social)](https://github.com/kongshipinpai/ai-find/stargazers)
+[![Downloads](https://img.shields.io/github/downloads/kongshipinpai/ai-find/total?style=flat-square)](https://github.com/kongshipinpai/ai-find/releases)
 
 [中文](README.md) · [English](README.en.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Français](README.fr.md) · [Русский](README.ru.md)
 
-**· [📥 下载安装包](https://github.com/kongshipinpai/kongai-trending/releases) · [🗺️ 路线图](#-路线图-roadmap) · [🤝 参与贡献](#-参与贡献-contributing) · [💬 讨论区](https://github.com/kongshipinpai/kongai-trending/discussions) ·**
+**· [📥 下载安装包](https://github.com/kongshipinpai/ai-find/releases) · [🗺️ 路线图](#-路线图-roadmap) · [🤝 参与贡献](#-参与贡献-contributing) · [💬 讨论区](https://github.com/kongshipinpai/ai-find/discussions) ·**
 
 </div>
 
@@ -117,7 +117,7 @@ GitHub Trending 只给你「今天最热的 25 个项目」；**AI观测站给�
 
 ## 🚀 快速开始（3 分钟）
 
-1. 打开 [Releases](https://github.com/kongshipinpai/kongai-trending/releases)，下载 Windows 安装包 `AI-Find-Setup-v1.0.0.exe`（Gitee 发行版提供三分卷，见 Release 内合并说明）。
+1. 打开 [Releases](https://github.com/kongshipinpai/ai-find/releases)，下载 Windows 安装包 `AI-Find-Setup-v1.0.0.exe`（Gitee 发行版提供三分卷，见 Release 内合并说明）。
 2. 双击安装，按向导选择目录。**无需注册、无需卡密、不设一机一码。**
 3. 首次启动自动拉取 26 个分类的全球榜单，约 30~60 秒；随后读本地缓存秒开。
 4. 数据超过 10 分钟会在后台静默刷新，也可点右上角「立即更新」手动刷新。
@@ -141,8 +141,8 @@ GitHub Trending 只给你「今天最热的 25 个项目」；**AI观测站给�
 
 ```bash
 # 环境：Node.js 18+
-git clone https://github.com/kongshipinpai/kongai-trending.git
-cd kongai-trending
+git clone https://github.com/kongshipinpai/ai-find.git
+cd ai-find
 npm install
 
 # 方式一：直接跑本地服务
@@ -194,7 +194,7 @@ npm run dist:win
 - [ ] 团队协作空间与共享榜单
 - [ ] 更多平台安装包
 
-完整记录见 [CHANGELOG.md](CHANGELOG.md)，也欢迎在 [Discussions](https://github.com/kongshipinpai/kongai-trending/discussions) 提你想加的功能。
+完整记录见 [CHANGELOG.md](CHANGELOG.md)，也欢迎在 [Discussions](https://github.com/kongshipinpai/ai-find/discussions) 提你想加的功能。
 
 ---
 
@@ -202,9 +202,9 @@ npm run dist:win
 
 欢迎提交 Issue、功能建议与 Pull Request。开坑前请先读 [CONTRIBUTING.md](CONTRIBUTING.md)，行为准则见 [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)。
 
-- 🐛 [报告 Bug](https://github.com/kongshipinpai/kongai-trending/issues/new/choose)
-- 💡 [提出功能建议](https://github.com/kongshipinpai/kongai-trending/discussions/categories/ideas)
-- 💬 [来讨论区聊聊](https://github.com/kongshipinpai/kongai-trending/discussions)
+- 🐛 [报告 Bug](https://github.com/kongshipinpai/ai-find/issues/new/choose)
+- 💡 [提出功能建议](https://github.com/kongshipinpai/ai-find/discussions/categories/ideas)
+- 💬 [来讨论区聊聊](https://github.com/kongshipinpai/ai-find/discussions)
 
 如果只想支持一下，**Star 就是最低成本、最有效的贡献**。
 

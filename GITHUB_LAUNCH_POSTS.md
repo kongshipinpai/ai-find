@@ -1,6 +1,6 @@
 # 孔爱-AI观测站 · 站外发布文案（可直接复制）
 
-> 三个渠道，按平台调性写好。发布前把仓库链接 `https://github.com/kongshipinpai/kongai-trending` 带上。
+> 三个渠道，按平台调性写好。发布前把仓库链接 `https://github.com/kongshipinpai/ai-find` 带上。
 > 核心原则：讲「解决了什么问题」，不讲「我做了个软件」；文末自然带链接，不求 star。
 
 ---
@@ -42,7 +42,7 @@ and show star counts. Here the weekly/monthly/rising deltas come from parsing
 real Trending change data, and the download board uses Releases asset counts
 (GitHub does not expose clone counts) with estimates clearly marked.
 
-Repo: https://github.com/kongshipinpai/kongai-trending
+Repo: https://github.com/kongshipinpai/ai-find
 Windows installer is in Releases.
 
 It's a free tool, no account, no key. Feedback on the data sources or the
@@ -84,7 +84,7 @@ signals people use for "trending" beyond stars.
 把超时提到 240 秒、下载量候选砍半加预算上限才修好。有做数据聚合的
 同学可以留意这类超时 > 流水线的隐性 bug。
 
-仓库：https://github.com/kongshipinpai/kongai-trending
+仓库：https://github.com/kongshipinpai/ai-find
 免费工具，无需账号和 key，安装包在 Releases。
 
 欢迎拍砖数据源和排序口径。
@@ -127,7 +127,7 @@ concurrency limiter 防限流；week/month/velocity 由 stars 现场派生，落
 ## 结果
 26 分类 × 7 榜，六语言，单文件安装包，10 分钟自动更新。
 
-仓库：https://github.com/kongshipinpai/kongai-trending
+仓库：https://github.com/kongshipinpai/ai-find
 ```
 
 > 掘金要点：发「技术复盘」而非「产品发布」，把踩坑部分写足，读者更买账；文末自然带仓库链接。

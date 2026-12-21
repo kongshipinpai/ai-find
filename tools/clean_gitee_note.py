@@ -21,7 +21,7 @@ def api(path, method='GET', data=None):
         return None
 
 
-rels = api('/repos/kongshipinpai/kongai-trending/releases?per_page=50')
+rels = api('/repos/kongshipinpai/ai-find/releases?per_page=50')
 grel = next(r for r in rels if r.get('tag_name') == 'v1.0.0')
 rid = grel['id']
 for a in (grel.get('assets') or []):
@@ -29,7 +29,7 @@ for a in (grel.get('assets') or []):
         continue
     aid = a.get('id')
     if aid:
-        print('DEL_DIRECT', api('/repos/kongshipinpai/kongai-trending/releases/%s/attach_files/%s' % (rid, aid), 'DELETE'))
+        print('DEL_DIRECT', api('/repos/kongshipinpai/ai-find/releases/%s/attach_files/%s' % (rid, aid), 'DELETE'))
         continue
     class NR(urllib.request.HTTPRedirectHandler):
         def redirect_request(self, req, fp, code, msg, headers, newurl):
@@ -44,6 +44,6 @@ for a in (grel.get('assets') or []):
         loc = e.headers.get('Location', '') or ''
     mm = re.search(r'/attach_files/(\d+)/download', loc)
     if mm:
-        print('DEL_VIA_REDIRECT', api('/repos/kongshipinpai/kongai-trending/releases/%s/attach_files/%s' % (rid, mm.group(1)), 'DELETE'))
+        print('DEL_VIA_REDIRECT', api('/repos/kongshipinpai/ai-find/releases/%s/attach_files/%s' % (rid, mm.group(1)), 'DELETE'))
     else:
         print('NO_ID_FOUND', a.get('name'), loc[:120])

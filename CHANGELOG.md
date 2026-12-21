@@ -25,4 +25,4 @@
 ### 授权 / License
 - 采用孔爱非商业许可（KNCL）：仅供学习与自用，禁止商用，借鉴需鸣谢并标注官网
 
-[1.0.0]: https://github.com/kongshipinpai/kongai-trending/releases/tag/v1.0.0
+[1.0.0]: https://github.com/kongshipinpai/ai-find/releases/tag/v1.0.0

@@ -7,14 +7,14 @@
 **GitHub の 15,000+ オープンソースプロジェクトを、絞り込み・比較・オフライン閲覧までできるローカルワークベンチに。**
 
 [![License: 孔愛非商用ライセンス](https://img.shields.io/badge/license-NonCommercial-ff69b4.svg)](LICENSE)
-[![Platform](https://img.shields.io/badge/platform-Windows-0078D4.svg)](https://github.com/kongshipinpai/kongai-trending/releases)
-[![Version](https://img.shields.io/badge/version-v1.0.0-ff69b4.svg)](https://github.com/kongshipinpai/kongai-trending/releases)
-[![GitHub stars](https://img.shields.io/github/stars/kongshipinpai/kongai-trending?style=social)](https://github.com/kongshipinpai/kongai-trending/stargazers)
-[![Downloads](https://img.shields.io/github/downloads/kongshipinpai/kongai-trending/total?style=flat-square)](https://github.com/kongshipinpai/kongai-trending/releases)
+[![Platform](https://img.shields.io/badge/platform-Windows-0078D4.svg)](https://github.com/kongshipinpai/ai-find/releases)
+[![Version](https://img.shields.io/badge/version-v1.0.0-ff69b4.svg)](https://github.com/kongshipinpai/ai-find/releases)
+[![GitHub stars](https://img.shields.io/github/stars/kongshipinpai/ai-find?style=social)](https://github.com/kongshipinpai/ai-find/stargazers)
+[![Downloads](https://img.shields.io/github/downloads/kongshipinpai/ai-find/total?style=flat-square)](https://github.com/kongshipinpai/ai-find/releases)
 
 [中文](README.md) · [English](README.en.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Français](README.fr.md) · [Русский](README.ru.md)
 
-**· [📥 インストーラーをダウンロード](https://github.com/kongshipinpai/kongai-trending/releases) · [🗺️ ロードマップ](#-ロードマップ) · [🤝 コントリビュート](#-コントリビュート) · [💬 ディスカッション](https://github.com/kongshipinpai/kongai-trending/discussions) ·**
+**· [📥 インストーラーをダウンロード](https://github.com/kongshipinpai/ai-find/releases) · [🗺️ ロードマップ](#-ロードマップ) · [🤝 コントリビュート](#-コントリビュート) · [💬 ディスカッション](https://github.com/kongshipinpai/ai-find/discussions) ·**
 
 </div>
 
@@ -80,13 +80,13 @@ UIは**日本語 / 中国語 / 英語 / 韓国語 / フランス語 / ロシア�
 
 ## ダウンロード
 
-[Releases](https://github.com/kongshipinpai/kongai-trending/releases)からインストーラーを取得してください。**永久無料 — 登録・ライセンスキー・端末紐付けは不要です。**
+[Releases](https://github.com/kongshipinpai/ai-find/releases)からインストーラーを取得してください。**永久無料 — 登録・ライセンスキー・端末紐付けは不要です。**
 
 ## ソースから実行
 
 ```bash
-git clone https://github.com/kongshipinpai/kongai-trending.git
-cd kongai-trending
+git clone https://github.com/kongshipinpai/ai-find.git
+cd ai-find
 npm install
 node server.js        # http://127.0.0.1:18788
 npm start             # Electronデスクトップアプリ
@@ -109,14 +109,14 @@ GitHubはプロジェクトのダウンロード数を公開していません�
 - [ ] チームワークスペースと共有ランキング
 - [ ] より多くのプラットフォーム向けインストーラー
 
-全記録は [CHANGELOG.md](CHANGELOG.md)、機能提案は [Discussions](https://github.com/kongshipinpai/kongai-trending/discussions)へ。
+全記録は [CHANGELOG.md](CHANGELOG.md)、機能提案は [Discussions](https://github.com/kongshipinpai/ai-find/discussions)へ。
 
 ## コントリビュート
 
 Issue・機能提案・PR を歓迎します。まず [CONTRIBUTING.md](CONTRIBUTING.md) をお読みください。
 
-- 🐛 [バグ報告](https://github.com/kongshipinpai/kongai-trending/issues/new/choose)
-- 💡 [機能提案](https://github.com/kongshipinpai/kongai-trending/discussions/categories/ideas)
+- 🐛 [バグ報告](https://github.com/kongshipinpai/ai-find/issues/new/choose)
+- 💡 [機能提案](https://github.com/kongshipinpai/ai-find/discussions/categories/ideas)
 - ⭐ Star も立派な貢献です。
 
 ## 利用ライセンス（必読）

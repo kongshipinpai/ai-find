@@ -9,7 +9,7 @@
 
 | 项目 | 现状 |
 | --- | --- |
-| 仓库 | `kongshipinpai/kongai-trending`，单提交，main 分支 |
+| 仓库 | `kongshipinpai/ai-find`，单提交，main 分支 |
 | Star / Fork / Watcher | 0 / 0 / 0 |
 | Description | 已改为价值导向文案 |
 | Topics | 20 个（上限） |
@@ -60,7 +60,7 @@
 给 30~50 个真实认识的人发**个性化**消息，不要群发。模板：
 
 > 我做了个本地运行的 GitHub 项目发现工具，把 26 个分类、每榜 1 万条开源项目整理成可筛选、可对比、可离线看的桌面工作台，六语种，免费无注册。
-> 如果你平时也要找开源项目，能不能帮我点个 Star 支持一下？链接：https://github.com/kongshipinpai/kongai-trending
+> 如果你平时也要找开源项目，能不能帮我点个 Star 支持一下？链接：https://github.com/kongshipinpai/ai-find
 
 要点：
 - 说明「为什么对他有用」，而不是「请支持我」
@@ -89,7 +89,7 @@
 >
 > AI Find is a local desktop app that organizes 15,000+ GitHub projects into an all-projects board plus 26 categories × 7 rankings (10,000 rows each). It supports six languages, works offline from cache, uses real daily/weekly/monthly gains from the open-source GitHub Trending API plus GitHub Archive `WatchEvent`, and has a built-in downloader that prefers Release installers over source zips.
 >
-> Free, no signup, no license key. Windows installer and source available here: https://github.com/kongshipinpai/kongai-trending
+> Free, no signup, no license key. Windows installer and source available here: https://github.com/kongshipinpai/ai-find
 >
 > Happy to answer questions about the data pipeline, the downloader, or the six-language design.
 

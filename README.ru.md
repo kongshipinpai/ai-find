@@ -7,14 +7,14 @@
 **15 000+ open-source проектов GitHub в одном локальном рабочем месте: фильтруйте, сравнивайте, работайте офлайн.**
 
 [![License: Некоммерческая лицензия KongAI](https://img.shields.io/badge/license-NonCommercial-ff69b4.svg)](LICENSE)
-[![Platform](https://img.shields.io/badge/platform-Windows-0078D4.svg)](https://github.com/kongshipinpai/kongai-trending/releases)
-[![Version](https://img.shields.io/badge/version-v1.0.0-ff69b4.svg)](https://github.com/kongshipinpai/kongai-trending/releases)
-[![GitHub stars](https://img.shields.io/github/stars/kongshipinpai/kongai-trending?style=social)](https://github.com/kongshipinpai/kongai-trending/stargazers)
-[![Downloads](https://img.shields.io/github/downloads/kongshipinpai/kongai-trending/total?style=flat-square)](https://github.com/kongshipinpai/kongai-trending/releases)
+[![Platform](https://img.shields.io/badge/platform-Windows-0078D4.svg)](https://github.com/kongshipinpai/ai-find/releases)
+[![Version](https://img.shields.io/badge/version-v1.0.0-ff69b4.svg)](https://github.com/kongshipinpai/ai-find/releases)
+[![GitHub stars](https://img.shields.io/github/stars/kongshipinpai/ai-find?style=social)](https://github.com/kongshipinpai/ai-find/stargazers)
+[![Downloads](https://img.shields.io/github/downloads/kongshipinpai/ai-find/total?style=flat-square)](https://github.com/kongshipinpai/ai-find/releases)
 
 [中文](README.md) · [English](README.en.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Français](README.fr.md) · [Русский](README.ru.md)
 
-**· [📥 Скачать установщик](https://github.com/kongshipinpai/kongai-trending/releases) · [🗺️ Дорожная карта](#-дорожная-карта) · [🤝 Участие](#-участие) · [💬 Обсуждения](https://github.com/kongshipinpai/kongai-trending/discussions) ·**
+**· [📥 Скачать установщик](https://github.com/kongshipinpai/ai-find/releases) · [🗺️ Дорожная карта](#-дорожная-карта) · [🤝 Участие](#-участие) · [💬 Обсуждения](https://github.com/kongshipinpai/ai-find/discussions) ·**
 
 </div>
 
@@ -80,13 +80,13 @@ AI Find — это **локальное десктопное приложени�
 
 ## Скачивание
 
-Установщик на [Releases](https://github.com/kongshipinpai/kongai-trending/releases). **Бесплатно навсегда — без регистрации, ключей и привязки к устройству.**
+Установщик на [Releases](https://github.com/kongshipinpai/ai-find/releases). **Бесплатно навсегда — без регистрации, ключей и привязки к устройству.**
 
 ## Запуск из исходников
 
 ```bash
-git clone https://github.com/kongshipinpai/kongai-trending.git
-cd kongai-trending
+git clone https://github.com/kongshipinpai/ai-find.git
+cd ai-find
 npm install
 node server.js        # http://127.0.0.1:18788
 npm start             # десктопное приложение Electron
@@ -109,14 +109,14 @@ GitHub **не публикует** число скачиваний проект�
 - [ ] Командные рабочие пространства и общие рейтинги
 - [ ] Установщики для других платформ
 
-Полная история в [CHANGELOG.md](CHANGELOG.md), предложения — в [Discussions](https://github.com/kongshipinpai/kongai-trending/discussions).
+Полная история в [CHANGELOG.md](CHANGELOG.md), предложения — в [Discussions](https://github.com/kongshipinpai/ai-find/discussions).
 
 ## Участие
 
 Issue, идеи и PR приветствуются — сначала прочитайте [CONTRIBUTING.md](CONTRIBUTING.md).
 
-- 🐛 [Сообщить об ошибке](https://github.com/kongshipinpai/kongai-trending/issues/new/choose)
-- 💡 [Предложить функцию](https://github.com/kongshipinpai/kongai-trending/discussions/categories/ideas)
+- 🐛 [Сообщить об ошибке](https://github.com/kongshipinpai/ai-find/issues/new/choose)
+- 💡 [Предложить функцию](https://github.com/kongshipinpai/ai-find/discussions/categories/ideas)
 - ⭐ Star — тоже вклад в проект.
 
 ## Лицензия (обязательно к прочтению)

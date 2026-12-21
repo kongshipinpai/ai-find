@@ -7,14 +7,14 @@
 **15,000+ open-source projects, packed into a local workbench you can filter, compare, and use offline.**
 
 [![License: KongAI Non-Commercial](https://img.shields.io/badge/license-NonCommercial-ff69b4.svg)](LICENSE)
-[![Platform](https://img.shields.io/badge/platform-Windows-0078D4.svg)](https://github.com/kongshipinpai/kongai-trending/releases)
-[![Version](https://img.shields.io/badge/version-v1.0.0-ff69b4.svg)](https://github.com/kongshipinpai/kongai-trending/releases)
-[![GitHub stars](https://img.shields.io/github/stars/kongshipinpai/kongai-trending?style=social)](https://github.com/kongshipinpai/kongai-trending/stargazers)
-[![Downloads](https://img.shields.io/github/downloads/kongshipinpai/kongai-trending/total?style=flat-square)](https://github.com/kongshipinpai/kongai-trending/releases)
+[![Platform](https://img.shields.io/badge/platform-Windows-0078D4.svg)](https://github.com/kongshipinpai/ai-find/releases)
+[![Version](https://img.shields.io/badge/version-v1.0.0-ff69b4.svg)](https://github.com/kongshipinpai/ai-find/releases)
+[![GitHub stars](https://img.shields.io/github/stars/kongshipinpai/ai-find?style=social)](https://github.com/kongshipinpai/ai-find/stargazers)
+[![Downloads](https://img.shields.io/github/downloads/kongshipinpai/ai-find/total?style=flat-square)](https://github.com/kongshipinpai/ai-find/releases)
 
 [中文](README.md) · [English](README.en.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Français](README.fr.md) · [Русский](README.ru.md)
 
-**· [📥 Download](https://github.com/kongshipinpai/kongai-trending/releases) · [🗺️ Roadmap](#-roadmap) · [🤝 Contributing](#-contributing) · [💬 Discussions](https://github.com/kongshipinpai/kongai-trending/discussions) ·**
+**· [📥 Download](https://github.com/kongshipinpai/ai-find/releases) · [🗺️ Roadmap](#-roadmap) · [🤝 Contributing](#-contributing) · [💬 Discussions](https://github.com/kongshipinpai/ai-find/discussions) ·**
 
 </div>
 
@@ -103,7 +103,7 @@ Boards refresh every 10 minutes; live heat refreshes in the background every 10 
 
 ## 🚀 Quick start (3 minutes)
 
-1. Download `AI-Find-Setup-v1.0.0.exe` from [Releases](https://github.com/kongshipinpai/kongai-trending/releases). The Gitee release provides a 3-part split — see the merge note there.
+1. Download `AI-Find-Setup-v1.0.0.exe` from [Releases](https://github.com/kongshipinpai/ai-find/releases). The Gitee release provides a 3-part split — see the merge note there.
 2. Run the installer. **No registration, no license key, no device binding.**
 3. First launch fetches 26 categories (about 30–60 seconds); the UI is usable while it loads.
 4. After that it opens instantly from cache and refreshes silently every 10 minutes, or press **Refresh now**.
@@ -125,8 +125,8 @@ Boards refresh every 10 minutes; live heat refreshes in the background every 10 
 
 ```bash
 # Node.js 18+
-git clone https://github.com/kongshipinpai/kongai-trending.git
-cd kongai-trending
+git clone https://github.com/kongshipinpai/ai-find.git
+cd ai-find
 npm install
 node server.js        # http://127.0.0.1:18788
 npm start             # Electron desktop app
@@ -164,7 +164,7 @@ GitHub does **not** publish project download counts. Values labeled "estimated" 
 - [ ] Team workspaces and shared boards
 - [ ] Installers for more platforms
 
-See [CHANGELOG.md](CHANGELOG.md) and propose features in [Discussions](https://github.com/kongshipinpai/kongai-trending/discussions).
+See [CHANGELOG.md](CHANGELOG.md) and propose features in [Discussions](https://github.com/kongshipinpai/ai-find/discussions).
 
 ---
 
@@ -172,9 +172,9 @@ See [CHANGELOG.md](CHANGELOG.md) and propose features in [Discussions](https://g
 
 Issues, ideas and PRs are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) first; conduct is in [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
 
-- 🐛 [Report a bug](https://github.com/kongshipinpai/kongai-trending/issues/new/choose)
-- 💡 [Suggest a feature](https://github.com/kongshipinpai/kongai-trending/discussions/categories/ideas)
-- 💬 [Join Discussions](https://github.com/kongshipinpai/kongai-trending/discussions)
+- 🐛 [Report a bug](https://github.com/kongshipinpai/ai-find/issues/new/choose)
+- 💡 [Suggest a feature](https://github.com/kongshipinpai/ai-find/discussions/categories/ideas)
+- 💬 [Join Discussions](https://github.com/kongshipinpai/ai-find/discussions)
 
 A **Star** is the cheapest and most effective contribution.
 

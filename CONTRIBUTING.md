@@ -12,8 +12,8 @@
 ## 开发环境
 
 ```bash
-git clone https://github.com/kongshipinpai/kongai-trending.git
-cd kongai-trending
+git clone https://github.com/kongshipinpai/ai-find.git
+cd ai-find
 npm install
 node server.js        # http://127.0.0.1:18788
 npm start             # Electron 桌面应用

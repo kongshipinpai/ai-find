@@ -1,6 +1,6 @@
 # 孔爱-AI观测站 — 各平台发布文案（一键复制版）
 
-> 仓库：https://github.com/kongshipinpai/kongai-trending
+> 仓库：https://github.com/kongshipinpai/ai-find
 > 每条都是**完整成文**，复制后按平台语气微调即可发布。
 
 ---
@@ -11,7 +11,7 @@
 
 > 哥们，我做了个本地运行的 GitHub 项目发现工具，把 26 个分类、每榜 1 万条开源项目整理成可筛选、可对比、可离线看的桌面工作台，六语种，免费无注册。
 >
-> 如果你平时也要找开源项目做选型，能不能帮我点个 Star 支持一下？链接：https://github.com/kongshipinpai/kongai-trending
+> 如果你平时也要找开源项目做选型，能不能帮我点个 Star 支持一下？链接：https://github.com/kongshipinpai/ai-find
 >
 > 用着有任何问题直接跟我说，我当天回。
 
@@ -19,7 +19,7 @@
 
 > Hey — I built a local desktop app that organizes 15,000+ GitHub projects into filterable, comparable, offline-ready workbench with six languages. Free, no signup.
 >
-> If you ever pick open-source libs for projects, could you drop a Star? https://github.com/kongshipinpai/kongai-trending
+> If you ever pick open-source libs for projects, could you drop a Star? https://github.com/kongshipinpai/ai-find
 >
 > Any feedback welcome, I reply within a day.
 
@@ -57,12 +57,12 @@
 >
 > #### 截图
 >
-> ![主界面](https://raw.githubusercontent.com/kongshipinpai/kongai-trending/main/screenshots/01-main.png)
+> ![主界面](https://raw.githubusercontent.com/kongshipinpai/ai-find/main/screenshots/01-main.png)
 >
 > #### 下载
 >
-> Windows 安装包：https://github.com/kongshipinpai/kongai-trending/releases
-> 源码：https://github.com/kongshipinpai/kongai-trending
+> Windows 安装包：https://github.com/kongshipinpai/ai-find/releases
+> 源码：https://github.com/kongshipinpai/ai-find
 >
 > 免费、无注册、无卡密。如果对你有用，点个 Star 支持一下 🙏
 
@@ -88,7 +88,7 @@
 > - 内置下载器，自动拿 Release 安装包，不给源码
 > - CSV / JSON / PNG 导出 + 飞书 / 钉钉 / Slack Webhook
 >
-> Windows 安装包和源码都在：https://github.com/kongshipinpai/kongai-trending
+> Windows 安装包和源码都在：https://github.com/kongshipinpai/ai-find
 >
 > 免费无注册。欢迎提 issue，也欢迎 Star。
 
@@ -126,7 +126,7 @@
 >
 > 六语种界面 + 六语种四段式解读、本地缓存、内置下载器（优先 Release 安装包）、CSV/JSON/PNG 导出、Webhook 推送。
 >
-> 源码与安装包：https://github.com/kongshipinpai/kongai-trending
+> 源码与安装包：https://github.com/kongshipinpai/ai-find
 
 ---
 
@@ -151,7 +151,7 @@
 > - 本地缓存，断网可看
 > - 内置下载器直接拿 Release 安装包，不给源码 zip
 >
-> Windows 安装包：https://github.com/kongshipinpai/kongai-trending/releases
+> Windows 安装包：https://github.com/kongshipinpai/ai-find/releases
 >
 > 免费无注册，欢迎 Star。
 
@@ -169,7 +169,7 @@ Show HN: AI Find – a local, six-language workbench to discover 15,000+ open-so
 >
 > AI Find is a local desktop app that organizes 15,000+ GitHub projects into an all-projects board plus 26 categories × 7 rankings (10,000 rows each). It supports six languages, works offline from cache, uses real daily/weekly/monthly gains from the open-source GitHub Trending API plus GitHub Archive `WatchEvent`, and has a built-in downloader that prefers Release installers over source zips.
 >
-> Free, no signup, no license key. Windows installer and source available here: https://github.com/kongshipinpai/kongai-trending
+> Free, no signup, no license key. Windows installer and source available here: https://github.com/kongshipinpai/ai-find
 >
 > Happy to answer questions about the data pipeline, the downloader, or the six-language design.
 
@@ -202,11 +202,11 @@ I Built a Local Workbench to Find Open-Source Projects Before They Trend
 >
 > #### Screenshots
 >
-> ![Main UI](https://raw.githubusercontent.com/kongshipinpai/kongai-trending/main/screenshots/01-main.png)
+> ![Main UI](https://raw.githubusercontent.com/kongshipinpai/ai-find/main/screenshots/01-main.png)
 >
 > #### Try it
 >
-> Windows installer + source: https://github.com/kongshipinpai/kongai-trending
+> Windows installer + source: https://github.com/kongshipinpai/ai-find
 >
 > Free, no signup. Star if useful 🙏
 >
@@ -226,7 +226,7 @@ I built a local tool that turns 15,000+ GitHub repos into a filterable decision 
 >
 > AI Find does that: all-projects board + 26 categories × 7 rankings (10k rows each), six-language UI and summaries, real daily / weekly / monthly gains from the open-source GitHub Trending API and GitHub Archive WatchEvent, built-in downloader that prefers Release installers over source zips.
 >
-> Free, no signup, Windows installer + source: https://github.com/kongshipinpai/kongai-trending
+> Free, no signup, Windows installer + source: https://github.com/kongshipinpai/ai-find
 >
 > Happy to answer questions.
 
@@ -264,7 +264,7 @@ Add AI Find
 
 ### 正文
 
-> - **Repo**: https://github.com/kongshipinpai/kongai-trending
+> - **Repo**: https://github.com/kongshipinpai/ai-find
 > - **One-line**: A local, six-language workbench to discover and compare 15,000+ GitHub projects, with offline cache and real star gains from the open-source GitHub Trending API and GitHub Archive WatchEvent.
 > - **Why fit**: Open-source project discovery / developer tools category. Free, no signup, Windows installer available.
 
@@ -276,7 +276,7 @@ Add AI Find
 
 > 做了个本地运行的 GitHub 开源项目发现工具：26 分类 × 7 榜、每榜 1 万条、六语种、离线可看、内置下载器直接拿安装包。免费无注册。
 >
-> https://github.com/kongshipinpai/kongai-trending
+> https://github.com/kongshipinpai/ai-find
 >
 > 点个 Star 就是最大支持 🙏
 
@@ -292,6 +292,6 @@ Add AI Find
 >
 > 免费、无注册、无卡密。
 >
-> Windows 安装包：https://github.com/kongshipinpai/kongai-trending/releases
+> Windows 安装包：https://github.com/kongshipinpai/ai-find/releases
 >
 > 如果它帮你省下一次选型时间，点个 Star 就是最大的支持。
